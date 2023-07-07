@@ -9,4 +9,6 @@
 ### 📡[NFC Scan](https://github.com/AxelFougues/ZINC-public-resources/wiki/NFC-Scan)
 ### 📡[NDEF Manager](https://github.com/AxelFougues/ZINC-public-resources/wiki/NDEF-Manager)
 
-# 🗂Local Files
+# ⚙️Customization, data export, and file management
+
+### 📁[Local Files](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files)
