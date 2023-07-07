@@ -178,7 +178,7 @@ While the types and the date are purely indicative, the name must contain the up
 {
    "testType":1,
    "waveType":2,
-   "userUpgrade":{ //See User Data Directory
+   "userUpgrade":{
       "id":"17a3a4b3d3bf0847600d8f4434bz7dd531f5c63e0",
       "readableName":"Juniper",
       "product":"Sense52",
