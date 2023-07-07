@@ -274,6 +274,81 @@ The file name will be used as a display name in ZINC.
 ### File structure example
 To learn how to make your own maps go to the [Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Bubble-Worlds) page.
 
+## 🎨Theme
+### File naming and location
+A custom theme can be placed in `Theme\`.
+The file (if formatted correctly) will automatically be used in ZINC instead of the default themes.
+Naming: `*.JSON`
+
+### File structure example
+```
+{
+   "background1":{
+      "r":0.06666667014360428,
+      "g":0.07058823853731156,
+      "b":0.07450980693101883,
+      "a":1.0
+   },
+   "background2":{
+      "r":0.06666667014360428,
+      "g":0.07058823853731156,
+      "b":0.07450980693101883,
+      "a":1.0
+   },
+   "backgroundAngle":-45,
+   "panel1":{
+      "r":1.0,
+      "g":1.0,
+      "b":1.0,
+      "a":0.27843138575553896
+   },
+   "panel2":{
+      "r":0.0,
+      "g":0.0,
+      "b":0.0,
+      "a":0.0
+   },
+   "panelAngle":-45,
+   "highlight1":{
+      "r":0.05490197241306305,
+      "g":0.8352941274642944,
+      "b":0.6532025933265686,
+      "a":1.0
+   },
+   "highlight2":{
+      "r":0.0,
+      "g":0.33452075719833376,
+      "b":0.3400000035762787,
+      "a":1.0
+   },
+   "highlightAngle":-45,
+   "baseColor":{
+      "r":1.0,
+      "g":1.0,
+      "b":1.0,
+      "a":1.0
+   },
+   "accentColor":{
+      "r":0.054901961237192157,
+      "g":0.8352941274642944,
+      "b":0.6549019813537598,
+      "a":1.0
+   },
+   "halfTone":{
+      "r":1.0,
+      "g":1.0,
+      "b":1.0,
+      "a":0.2980392277240753
+   }
+}
+```
+ - `background`: Is a gradient from color 1 to color 2 with an angle of `backgroundAngle`. It mostly applies to large background surfaces.
+ - `panel`: Is a gradient from color 1 to color 2 with an angle of `panelAngle`. It applies mostly to buttons and other medium-sized surfaces.
+ - `highlight`: Is a gradient from color 1 to color 2 with an angle of `highlightAngle`. It applies mostly to outlines, icons, and accent elements.
+ - `baseColor`: The default flat color. Mostly for text and icons.
+ - `accent`: Similar to highlight but for text and some icons.
+ - `halfTone`: A faded-out color for less intrusive text and de-selected or unavailable icons.
+
 ## 📫Remote 
 Files in `Remote\` are extra content that has been synced from the web. For example, ZINC has an internal core database of products but if new products come out and ZINC is not easy to update then the new products can be added online and they will be pulled and merged automagically.
 ⚠️Avoid modifying the files here as you could break things.
