@@ -144,6 +144,7 @@ User Upgrades are listed in a unique file `UserData\MyUpgrades.JSON`.
  - `installDate`: date of installation set by the user.
 
 **Locations**
+
 ```
 enum UpgradeLocation { 
    Thumb, 
@@ -172,6 +173,7 @@ The naming of the test result files follows this pattern:
 While the types and the date are purely indicative, the name must contain the upgrade id to be properly processed by ZINC.
 
 ### File structure example
+
 ```
 {
    "testType":1,
@@ -223,9 +225,11 @@ While the types and the date are purely indicative, the name must contain the up
  - `testTruths`: Correct responses, for test types where applicable.
 
 **Possible responses**
+
 `"yes","no","a","b","same"`
 
 **Response sets**
+
 ```
 YN: yes,no
 AB: a,b
@@ -233,6 +237,7 @@ ASB: a,same,b
 ```
 
 **Test types**
+
 ```
 enum HapticTestType { 
    Amplitude_Detection, //YN
@@ -241,7 +246,9 @@ enum HapticTestType {
    Temporal_Discrimination //tbd
 }
 ```
+
 **Wave types**
+
 ```
 enum TestWaveType { 
    Sine, 
@@ -251,6 +258,7 @@ enum TestWaveType {
 ```
 
 **Device types**
+
 ```
 enum LodestoneType { 
    DIY, 
