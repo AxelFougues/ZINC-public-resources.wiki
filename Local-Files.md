@@ -83,15 +83,15 @@ Custom products are listed in a unique file `UserData\CustomProducts.JSON`.
    ]
 }
 ```
- - readableName: The literal product name, is and should remain unique.
- - url: A link to the product's web page.
- - imageUrl: A link to an online image of the product.
- - isCustom: Has this product been added by the user? Always true for custom products.
- - xSizeMM, ySizeMM, zSizeMM: Dimensions of the product in millimeters.
- - typicalInfo: The standard NFC chip information for products with the "HF" tag. Used mostly for product matching when scanning NFC tags.
- - typicalIC: References the `readableName `of an internal IC database. For products with the "HF" tag. Used mostly for product matching when scanning NFC tags.
- - Brands: List of references to `readableName` of an internal Brands database.
- - tags: List of tags defining the product's capabilities. These are important since they are used to hide or enable options within other features such as haptic tests for magnets.
+ - `readableName`: The literal product name, is and should remain unique.
+ - `url`: A link to the product's web page.
+ - `imageUrl`: A link to an online image of the product.
+ - `isCustom`: Has this product been added by the user? Always true for custom products.
+ - `xSizeMM`, ySizeMM, zSizeMM: Dimensions of the product in millimeters.
+ - `typicalInfo`: The standard NFC chip information for products with the "HF" tag. Used mostly for product matching when scanning NFC tags.
+ - `typicalIC`: References the `readableName `of an internal IC database. For products with the "HF" tag. Used mostly for product matching when scanning NFC tags.
+ - `brands`: List of references to `readableName` of an internal Brands database.
+ - `tags`: List of tags defining the product's capabilities. These are important since they are used to hide or enable options within other features such as haptic tests for magnets.
 
 **Product Tags**
 ```
@@ -137,11 +137,11 @@ User Upgrades are listed in a unique file `UserData\MyUpgrades.JSON`.
 }
 ```
 
- - id: A unique identifier composed of the device's id and an incremental integer.
- - readableName: a literal name modifiable by the user.
- - product: the [product](https://github.com/AxelFougues/ZINC-public-resources/wiki/Products) associated with this upgrade, chosen by the user.
- - location: where the upgrade is located on the user, set by the user.
- - installDate: date of installation set by the user.
+ - `id`: A unique identifier composed of the device's id and an incremental integer.
+ - `readableName`: a literal name modifiable by the user.
+ - `product`: the [product](https://github.com/AxelFougues/ZINC-public-resources/wiki/Products) associated with this upgrade, chosen by the user.
+ - `location`: where the upgrade is located on the user, set by the user.
+ - `installDate`: date of installation set by the user.
 
 **Locations**
 ```
@@ -183,6 +183,7 @@ While the types and the date are purely indicative, the name must contain the up
       "locationIndex":12,
       "installDate":"06/10/2004"
    },
+   "device":1,
    "testFrequencies":[
       50.0,
       275.0,
@@ -210,13 +211,34 @@ While the types and the date are purely indicative, the name must contain the up
    ]
 }
 ```
+
+ - `testType`: Type of test that was done.
+ - `waveType`: Type of wave used for this test.
+ - `userUpgrade`: The biomagnet being tested.
+ - `device`: The lodestone or stimulation device used. 
+ - `testFrequencies`: Frequency values tested, in order, for test types where applicable.
+ - `testAmplitudes`: Amplitude values tested, in order, for test types where applicable.
+ - `testOffsets`: Offset values tested, in order, for test types where applicable.
+ - `testResponses`: User responses, in order.
+ - `testTruths`: Correct responses, for test types where applicable.
+
+**Possible responses**
+`"yes","no","a","b","same"`
+
+**Response sets**
+```
+YN: yes,no
+AB: a,b
+ASB: a,same,b
+```
+
 **Test types**
 ```
 enum HapticTestType { 
-   Amplitude_Detection, 
-   Amplitude_Discrimination, 
-   Frequency_Discrimination, 
-   Temporal_Discrimination
+   Amplitude_Detection, //YN
+   Amplitude_Discrimination, //ASB
+   Frequency_Discrimination, //tbd
+   Temporal_Discrimination //tbd
 }
 ```
 **Wave types**
@@ -227,6 +249,15 @@ enum TestWaveType {
    Saw 
 };
 ```
+
+**Device types**
+```
+enum LodestoneType { 
+   DIY, 
+   PICO 
+}
+```
+
 ## 🔮Bubble Worlds
 ### File naming and location
 Custom Bubble world maps can be placed in `BubbleWorlds\`.
