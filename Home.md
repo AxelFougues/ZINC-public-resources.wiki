@@ -15,7 +15,7 @@
 
 # 🧱Tools and libraries used by ZINC
 
-- Modified [FeedReader](https://github.com/arminreiter/FeedReader) by [arminreiter](https://github.com/arminreiter/FeedReader/commits?author=arminreiter)
+- [FeedReader](https://github.com/arminreiter/FeedReader) by [arminreiter](https://github.com/arminreiter/FeedReader/commits?author=arminreiter)
 - Reworked version of [Identicons](https://github.com/ShaanCoding/Identicons) by [ShaanCoding](https://github.com/ShaanCoding/Identicons/commits?author=ShaanCoding)
 - [Graph and Chart - Lite Edition](https://assetstore.unity.com/packages/tools/gui/graph-and-chart-lite-edition-148497) by [BitSplash Interactive](https://assetstore.unity.com/publishers/25730)
 - [Cross-Platform Native Plugins : Essential Kit (Mobile - iOS & Android)](https://assetstore.unity.com/packages/tools/integration/cross-platform-native-plugins-essential-kit-mobile-ios-android-140111) by [Voxel Busters Interactive](https://assetstore.unity.com/publishers/11527)
