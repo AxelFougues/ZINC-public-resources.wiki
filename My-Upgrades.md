@@ -16,6 +16,23 @@ Then follow the instructions attentively! Always reply truthfully, it's science,
 - When results are available a second button will be available. It will take you to the results dashboard. There you can toggle between visualizations and see a list of all your results. By default, all the results are used but you can select some of your results from the file list and tap the file with a magnifying glass icon to process just those.
 
 # 🛠Technical information
+## User upgrades
+The user upgrades list is saved localy under `UserData/Upgrades`.
+Each upgrade has a unique identifier composed of the Android device's unique identifier with and incremental integer appended to it.
+This identifier is used to associate other saved files such as tests results to the implant.
+If an upgrade is deleted, associated files will remain. 
+⚠️It is possible that a subsequently created implant obtains the same id as a deleted one in which case it might display preexisting files with the same id. This will be fixed.
+#### User Upgrade anatomy:
+```
+//Upgrade data
+ - id: unique identifier
+ - readableName: a textual name modifiable by the user
+ - product: the [product](https://github.com/AxelFougues/ZINC-public-resources/wiki/Products) associated with this upgrade, chosen by the user
+ - location: where the upgrade is located on the user, set by the user
+ - installDate: date of installation set by the user
+ 
+```
+
 ## Haptic tests
 Tests are done in "sequences":
 Each test type can be either skipped or done in one of the three levels (short, standard, long).
@@ -102,7 +119,7 @@ _In development._
 
 - Wave type toggles will limit the processed results to the selected types.
 
-Result file anatomy:
+#### Result file anatomy:
 ```
 //Test data
  - time: time and date when the test was saved
