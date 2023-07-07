@@ -17,21 +17,12 @@ Then follow the instructions attentively! Always reply truthfully, it's science,
 
 # 🛠Technical information
 ## User upgrades
-The user upgrades list is saved localy under `UserData/Upgrades`.
+The user upgrades list is saved localy under `UserData/Upgrades`, see [Local Files](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files).
 Each upgrade has a unique identifier composed of the Android device's unique identifier with and incremental integer appended to it.
 This identifier is used to associate other saved files such as tests results to the implant.
 If an upgrade is deleted, associated files will remain. 
 ⚠️It is possible that a subsequently created implant obtains the same id as a deleted one in which case it might display preexisting files with the same id. This will be fixed.
-#### User Upgrade anatomy:
-```
-//Upgrade data
- - id: unique identifier
- - readableName: a textual name modifiable by the user
- - product: the [product](https://github.com/AxelFougues/ZINC-public-resources/wiki/Products) associated with this upgrade, chosen by the user
- - location: where the upgrade is located on the user, set by the user
- - installDate: date of installation set by the user
- 
-```
+
 
 ## Haptic tests
 Tests are done in "sequences":
@@ -119,24 +110,7 @@ _In development._
 
 - Wave type toggles will limit the processed results to the selected types.
 
-#### Result file anatomy:
-```
-//Test data
- - time: time and date when the test was saved
- - testType: type of test(Amplitude_Detection, Amplitude_Discrimination, Frequency_Discrimination, Temporal_Discrimination)
- - waveType: wave used for this test (Sine, Square, Saw)
-
-//User data
- - userUpgrade: information about the tested bio-magnet
- - device: haptic stimulation device used for the test (DIY, PICO)
-
-//Test data lists
- - testFrequencies: frequency values per question in order, when applicable
- - testAmplitudes: amplitude values per question in order, when applicable
- - testOffsets: offset values per question in order, when applicable
- - testResponses: user answer per question in order
- - testTruths: correct answer per question in order, when applicable
-```
+For manipulating Haptic Test Result files see: [Local Files](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files)
 
 ## References
 - [Axel Fougues - Subdermal Magnetic Implants RnD](https://github.com/AxelFougues/Subdermal-Magnetic-Implants-RnD)
