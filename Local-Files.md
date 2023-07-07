@@ -5,7 +5,7 @@
 Custom products are listed in a unique file `UserData\CustomProducts.JSON`.
 
 ### File structure example
-```
+```json
 {
    "customProducts":[
       {
@@ -94,7 +94,7 @@ Custom products are listed in a unique file `UserData\CustomProducts.JSON`.
  - `tags`: List of tags defining the product's capabilities. These are important since they are used to hide or enable options within other features such as haptic tests for magnets.
 
 **Product Tags**
-```
+```csharp
 enum ProductTag {
     none = 0,
     LF = 1 << 0,
@@ -116,7 +116,7 @@ enum ProductTag {
 User Upgrades are listed in a unique file `UserData\MyUpgrades.JSON`.
 
 ### File structure example
-```
+```json
 {
    "savableUserUpgrades":[
       {
@@ -145,7 +145,7 @@ User Upgrades are listed in a unique file `UserData\MyUpgrades.JSON`.
 
 **Locations**
 
-```
+```csharp
 enum UpgradeLocation { 
    Thumb, 
    Index_finger, 
@@ -174,7 +174,7 @@ While the types and the date are purely indicative, the name must contain the up
 
 ### File structure example
 
-```
+```json
 {
    "testType":1,
    "waveType":2,
@@ -238,7 +238,7 @@ ASB: a,same,b
 
 **Test types**
 
-```
+```csharp
 enum HapticTestType { 
    Amplitude_Detection, //YN
    Amplitude_Discrimination, //ASB
@@ -249,7 +249,7 @@ enum HapticTestType {
 
 **Wave types**
 
-```
+```csharp
 enum TestWaveType { 
    Sine, 
    Square, 
@@ -259,7 +259,7 @@ enum TestWaveType {
 
 **Device types**
 
-```
+```csharp
 enum LodestoneType { 
    DIY, 
    PICO 
@@ -281,7 +281,7 @@ The file (if formatted correctly) will automatically be used in ZINC instead of 
 Naming: `*.JSON`
 
 ### File structure example
-```
+```json
 {
    "background1":{
       "r":0.06666667014360428,
