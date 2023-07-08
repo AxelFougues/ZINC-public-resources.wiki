@@ -12,15 +12,14 @@ This feature, in conjunction with a [Lodestone](https://github.com/AxelFougues/L
 - Imagine yourself inside a big sphere, of which you are touching the interior. Slowly move your arm around your shoulder (keeping it extended). Close your eyes and focus on what you're sensing. Map out a small area, get your bearings then move on. You're doing it!
 
 # 🛠Technical information
-## General design
 
-### Glossary
+## Glossary
  - `channel`: Output audio channel to magnet stimulator (ie: mono, left, right).
  - `layer`: The map's red, green, blue, and alpha layers that will be sampled.
  - `sample`: The set of values pulled from the layers for a user's position at time T.
  - `layer properties`: Set of rules defining how a sample should be processed into haptic signals.
 
-### Map construction
+## Map construction
 Bubble World maps are encoded in .png images. The RGBA channels are treated separately.
 
 To create a map you must provide a square 2048*2048 RGBA texture in PNG format. The file's name will be used as a display name within the app.
@@ -30,16 +29,47 @@ This flat texture will be mapped to a sphere and wrapping your head around the d
 
 ![Spherical mapping illustration](https://github.com/AxelFougues/ZINC-public-resources/blob/main/Resources/BubbleWorlds/Sphere%20Mapping%20Illustration2.png?raw=true)
 
-### Custom layer properties
-
-A .JSON file of **the same name** can be provided optionally to override the default layer properties. See [Local Files](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files) for details. These properties will define how each image layer will be interpreted and subsequently felt.
-
-### Rendering loop
+## Rendering loop
 
 **Rendering process**
 
 ![Rendering Process](https://github.com/AxelFougues/ZINC-public-resources/blob/main/Resources/BubbleWorlds/Bubble%20World%20Rendering%20Process.png?raw=true)
 The rendering process pulls samples from the map at the user's current location at a fixed sampling rate. The sample is then processed using the relevant layer properties. Finally, the resulting signal parameters are applied to the output.
+
+## Custom layer properties
+
+A .JSON file of **the same name** can be provided optionally to override the default layer properties. See [Local Files](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files) for details. These properties will define how each image layer will be interpreted and subsequently felt.
+
+The sampling can happen in two ways:
+
+ - Simple: The value of the layer is taken at the pixel corresponding to the user's location. In this case, the user's z-rotation (along the arm's axis) does not impact the sample.
+
+ - Directional: A Sobel filter is applied to the area where the user is located to extract the gradient direction at that point. The sample will then consist of the normalized difference between the gradient direction and the user's facing direction on the map.
+
+The sample value must then influence one (or more) of the signal's parameters. This is done by applying an "effect function" as such `X = effect(sampled value)`. For example:
+
+Setting `globalAmplitudeEffect `in layer 1 (green) properties to `linear` means that the amplitude of the stimulation signal will be equal to the green value in the spot pointed to on the map.
+
+**Linear:**
+
+<img src="https://github.com/AxelFougues/ZINC-public-resources/blob/main/Resources/BubbleWorlds/EffectLinear.png?raw=true" width="300">
+
+**EaseOut:**
+
+<img src="https://github.com/AxelFougues/ZINC-public-resources/blob/main/Resources/BubbleWorlds/EffectEaseOut.png?raw=true" width="300">
+
+**EaseIn:**
+
+<img src="https://github.com/AxelFougues/ZINC-public-resources/blob/main/Resources/BubbleWorlds/EffectEaseIn.png?raw=true" width="300">
+
+**EaseInOut:**
+
+<img src="https://github.com/AxelFougues/ZINC-public-resources/blob/main/Resources/BubbleWorlds/EffectEaseInOut.png?raw=true" width="300">
+
+**Step:**
+
+<img src="https://github.com/AxelFougues/ZINC-public-resources/blob/main/Resources/BubbleWorlds/EffectStep.png?raw=true" width="300">
+
 
 
 ## About spherical rendering and why?
