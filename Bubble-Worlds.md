@@ -30,7 +30,9 @@ This flat texture will be mapped to a sphere and wrapping your head around the d
 
 ![Spherical mapping illustration](https://github.com/AxelFougues/ZINC-public-resources/blob/main/Resources/BubbleWorlds/Sphere%20Mapping%20Illustration2.png?raw=true)
 
-A .JSON file of **the same name** can be provided optionally to override the default layer properties. See [Local Files](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files) for details.
+### Custom layer properties
+
+A .JSON file of **the same name** can be provided optionally to override the default layer properties. See [Local Files](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files) for details. These properties will define how each image layer will be interpreted and subsequently felt.
 
 ### Rendering loop
 
