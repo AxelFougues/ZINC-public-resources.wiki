@@ -1,15 +1,15 @@
 # 🔎About the feature
-Bubble Worlds is the first AR-Biomagnet crossover. A completely unexplored field of technology and haptics for us to discover and build together.
+Bubble Worlds is the very first sensing-based augmented reality experience. A completely unexplored field of technology and haptics for us to discover and build together.
 This feature, in conjunction with a [Lodestone](https://github.com/AxelFougues/Lodestone-biomagnet-tools), allows you to explore spherical "worlds" by sensing (touch using biomagnets). These "worlds" or "maps" can be incredibly complex yet they are so easy to make you could create one right now.
 
 # 🕹Tutorial
 ## Exploring a world
 
-- Open up Bubble Worlds and plug in your Lodestone. Now hold your device upsidedown with the Lodestone pointing outwards. Hold it so that the finger(s) with biomagnets are by the Lodestone.
+- Open up Bubble Worlds and plug in your Lodestone. Now hold your device upside down with the Lodestone pointing outwards. Hold it so that the finger(s) with biomagnets are by the Lodestone.
 
 - You are now in the world selector screen. You should see a short tutorial followed by a selection of preloaded worlds. Choose the first world, you will be taken to the navigation screen. Extend your arm in front of you with the Lodestone and finger pointing out.
 
-- Imagine yourself inside a big sphere, of which you are touching the interior. Slowly move your arm around your shoulder (keeping it extended). Close your eyes and focus on what you're sensing. Map out a small area, get your bearings them move on. You're doing it!
+- Imagine yourself inside a big sphere, of which you are touching the interior. Slowly move your arm around your shoulder (keeping it extended). Close your eyes and focus on what you're sensing. Map out a small area, get your bearings then move on. You're doing it!
 
 # 🛠Technical information
 ## Map construction
