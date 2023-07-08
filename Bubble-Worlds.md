@@ -12,8 +12,25 @@ This feature, in conjunction with a [Lodestone](https://github.com/AxelFougues/L
 - Imagine yourself inside a big sphere, of which you are touching the interior. Slowly move your arm around your shoulder (keeping it extended). Close your eyes and focus on what you're sensing. Map out a small area, get your bearings then move on. You're doing it!
 
 # 🛠Technical information
-## Map construction
-Soon
+## General design
+
+### Glossary
+ - `channel`: Output audio channel to magnet stimulator (ie: mono, left, right).
+ - `layer`: The map's red, green, blue, and alpha layers that will be sampled.
+ - `sample`: The set of values pulled from the layers for a user's position at time T.
+ - `layer properties`: Set of rules defining how a sample should be processed into haptic signals.
+
+### Map content and sampling
+Bubble World maps are encoded in .png images. The RGBA channels are treated separately
+
+### Rendering loop
+
+**Rendering process**
+
+![Rendering Process](https://github.com/AxelFougues/ZINC-public-resources/blob/main/Resources/BubbleWorlds/Bubble%20World%20Rendering%20Process.png?raw=true)
+
+The rendering process pulls samples from the map at the user's current location at a fixed sampling rate. The sample is then processed using the relevant layer properties. Finally, the resulting signal parameters are applied to the output.
+
 
 ## About spherical rendering and why?
 
