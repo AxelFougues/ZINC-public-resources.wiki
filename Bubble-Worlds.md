@@ -20,8 +20,12 @@ This feature, in conjunction with a [Lodestone](https://github.com/AxelFougues/L
  - `sample`: The set of values pulled from the layers for a user's position at time T.
  - `layer properties`: Set of rules defining how a sample should be processed into haptic signals.
 
-### Map content and sampling
-Bubble World maps are encoded in .png images. The RGBA channels are treated separately
+### Map construction
+Bubble World maps are encoded in .png images. The RGBA channels are treated separately.
+
+To create a map you must provide a square 2048*2048 RGBA texture in PNG format. The file's name will be used as a display name within the app.
+
+A .JSON file of **the same name** can be provided optionally to override the default layer properties. See [Local Files](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files) for details.
 
 ### Rendering loop
 
