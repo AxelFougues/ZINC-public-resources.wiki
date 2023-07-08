@@ -328,8 +328,127 @@ enum LodestoneType {
 Custom Bubble world maps can be placed in `BubbleWorlds\`.
 The file name will be used as a display name in ZINC.
 
-### File structure example
 To learn how to make your own maps go to the [Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Bubble-Worlds) page.
+
+### File structure example
+
+**Custom layer properties example file**
+
+```json
+{
+   "properties":[
+      {
+         "directional":false,
+         "globalAmplitudeEffect":1,
+         "sineAmplitudeEffect":0,
+         "sineFrequencyEffect":0,
+         "squareAmplitudeEffect":0,
+         "squareFrequencyEffect":0,
+         "sawAmplitudeEffect":0,
+         "sawFrequencyEffect":0,
+         "ampModFrequencyEffect":0,
+         "freqModfrequencyEffect":0,
+         "freqModIntensityEffect":0,
+         "baseGlobalAmplitude":0.0,
+         "baseSineAmplitude":1.0,
+         "baseSineFrequency":200.0,
+         "baseSquareAmplitude":0.0,
+         "baseSquareFrequency":0.0,
+         "baseSawAmplitude":0.0,
+         "baseSawFrequency":0.0,
+         "baseAmpModFrequency":0.0,
+         "baseFreqModfrequency":0.0,
+         "baseFreqModIntensity":0.0
+      },
+      {
+         "directional":false,
+         "globalAmplitudeEffect":1,
+         "sineAmplitudeEffect":0,
+         "sineFrequencyEffect":0,
+         "squareAmplitudeEffect":0,
+         "squareFrequencyEffect":0,
+         "sawAmplitudeEffect":0,
+         "sawFrequencyEffect":0,
+         "ampModFrequencyEffect":0,
+         "freqModfrequencyEffect":0,
+         "freqModIntensityEffect":0,
+         "baseGlobalAmplitude":0.0,
+         "baseSineAmplitude":1.0,
+         "baseSineFrequency":200.0,
+         "baseSquareAmplitude":0.0,
+         "baseSquareFrequency":0.0,
+         "baseSawAmplitude":0.0,
+         "baseSawFrequency":0.0,
+         "baseAmpModFrequency":0.0,
+         "baseFreqModfrequency":0.0,
+         "baseFreqModIntensity":0.0
+      },
+      {
+         "directional":false,
+         "globalAmplitudeEffect":1,
+         "sineAmplitudeEffect":0,
+         "sineFrequencyEffect":0,
+         "squareAmplitudeEffect":0,
+         "squareFrequencyEffect":0,
+         "sawAmplitudeEffect":0,
+         "sawFrequencyEffect":0,
+         "ampModFrequencyEffect":0,
+         "freqModfrequencyEffect":0,
+         "freqModIntensityEffect":0,
+         "baseGlobalAmplitude":0.0,
+         "baseSineAmplitude":1.0,
+         "baseSineFrequency":200.0,
+         "baseSquareAmplitude":0.0,
+         "baseSquareFrequency":0.0,
+         "baseSawAmplitude":0.0,
+         "baseSawFrequency":0.0,
+         "baseAmpModFrequency":0.0,
+         "baseFreqModfrequency":0.0,
+         "baseFreqModIntensity":0.0
+      },
+      {
+         "directional":false,
+         "globalAmplitudeEffect":1,
+         "sineAmplitudeEffect":0,
+         "sineFrequencyEffect":0,
+         "squareAmplitudeEffect":0,
+         "squareFrequencyEffect":0,
+         "sawAmplitudeEffect":0,
+         "sawFrequencyEffect":0,
+         "ampModFrequencyEffect":0,
+         "freqModfrequencyEffect":0,
+         "freqModIntensityEffect":0,
+         "baseGlobalAmplitude":0.0,
+         "baseSineAmplitude":1.0,
+         "baseSineFrequency":200.0,
+         "baseSquareAmplitude":0.0,
+         "baseSquareFrequency":0.0,
+         "baseSawAmplitude":0.0,
+         "baseSawFrequency":0.0,
+         "baseAmpModFrequency":0.0,
+         "baseFreqModfrequency":0.0,
+         "baseFreqModIntensity":0.0
+      }
+   ]
+}
+```
+
+ - `properties`: The sets of properties for Red, Green, Blue and Alph layers in that order.
+ - `directional`: Should the layer be sampled using directionality or simply by value, see [Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Bubble-Worlds) page.
+ - `[X]Effect`: The effect that the sampled value of the X parameter. There is a choice between a set of effect functions that are applied such as X = effect(sampled value);
+- `base[X]`: The default value X parameter should hold while not effected.
+
+**Effect Types (Functions)**
+```csharp
+ public enum EffectType { 
+   None, 
+   Linear, 
+   EaseOut, 
+   EaseIn, 
+   EaseInOut, 
+   Step 
+ }
+```
 
 ## 🎨Theme
 ### File naming and location
