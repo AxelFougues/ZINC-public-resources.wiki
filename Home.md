@@ -2,6 +2,7 @@
 # 📱Features
 
 ### 👨‍🔬[My Upgrades](https://github.com/AxelFougues/ZINC-public-resources/wiki/My-Upgrades)
+### 🗞[Feed](https://github.com/AxelFougues/ZINC-public-resources/wiki/Feed)
 ### 🔎[Products](https://github.com/AxelFougues/ZINC-public-resources/wiki/Products)
 ### 🧲[Haptic Lab](https://github.com/AxelFougues/ZINC-public-resources/wiki/Haptic-Lab)
 ### 🔮[Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Bubble-Worlds)
