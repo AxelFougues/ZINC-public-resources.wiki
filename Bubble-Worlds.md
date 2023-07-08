@@ -28,7 +28,6 @@ Bubble World maps are encoded in .png images. The RGBA channels are treated sepa
 **Rendering process**
 
 ![Rendering Process](https://github.com/AxelFougues/ZINC-public-resources/blob/main/Resources/BubbleWorlds/Bubble%20World%20Rendering%20Process.png?raw=true)
-
 The rendering process pulls samples from the map at the user's current location at a fixed sampling rate. The sample is then processed using the relevant layer properties. Finally, the resulting signal parameters are applied to the output.
 
 
