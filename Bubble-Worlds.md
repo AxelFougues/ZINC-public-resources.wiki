@@ -24,6 +24,11 @@ This feature, in conjunction with a [Lodestone](https://github.com/AxelFougues/L
 Bubble World maps are encoded in .png images. The RGBA channels are treated separately.
 
 To create a map you must provide a square 2048*2048 RGBA texture in PNG format. The file's name will be used as a display name within the app.
+This flat texture will be mapped to a sphere and wrapping your head around the distortions that that implies can be hard. I recommend using a 360° editing tool such as [PanoPainter (free)](https://panopainter.com/) to create your image. I also recommend working with separate layers for red, green, and blue and an additional black for the alpha channel.
+
+**Spherical mapping distortion example**
+
+![Spherical mapping illustration](https://github.com/AxelFougues/ZINC-public-resources/blob/main/Resources/BubbleWorlds/Sphere%20Mapping%20Illustration2.png?raw=true)
 
 A .JSON file of **the same name** can be provided optionally to override the default layer properties. See [Local Files](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files) for details.
 
