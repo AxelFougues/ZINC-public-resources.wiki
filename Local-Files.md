@@ -1,4 +1,61 @@
-# 📑File structure
+# 📑Files
+ZINC local files can be found at `/storage/emulated/<userid>/Android/data/com.AzApps.ZINC/files` on most devices (some older phones might point to a location on the SD card if present). Some Android file explorers might hide these folders to protect your feelings or something. Try another file explorer app or use your PC.
+
+- [🛍Custom Products](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#custom-products)
+- [💉User Upgrades](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#user-upgrades)
+- [☝️Haptic Test Results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#haptic-test-results)
+- [🔮Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#bubble-worlds)
+- [🎨Theme](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#theme)
+- [📫Remote](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#remote)
+
+## 🔔Feed Subscriptions
+### File naming and location
+Sources for the feed as well as the filters for those sources are fully customizable. Just modify the file at `UserData\FeedSubscriptions.JSON`.
+
+### File structure example
+```json
+{
+   "subscriptions":[
+      {
+         "rssUrl":"https://forum.dangerousthings.com/latest.rss",
+         "categoryFilters":[
+            "Projects",
+            "Dangerous Announcements",
+            "DT Info",
+            "Community Projects"
+         ],
+         "brands":[
+            "Dangerous Things"
+         ]
+      },
+      {
+         "rssUrl":"https://forum.biohack.me/index.php?p=/discussions/feed.rss",
+         "categoryFilters":[
+            "Announcements",
+            "Magnets",
+            "RFID/NFC",
+            "Coatings, transdermals, other implants",
+            "Prosthetics, wearables, and haptics"
+         ],
+         "brands":[
+            "Biohack.me"
+         ]
+      },
+      {
+         "rssUrl":"https://walletmor.com/blogs/news.atom",
+         "categoryFilters":[
+         ],
+         "brands":[
+            "Walletmor"
+         ]
+      }
+   ]
+}
+```
+
+ - `rssUrl`: The RSS or Atom feed url of the source
+ - `categoryFilters`: These filters will apply on the category field of the items coming from said source
+ - `brands`: A list of references to the `readableName` field of the internal brand database. Used to decorate feed items with icons representing the source.
 
 ## 🛍Custom Products
 ### File naming and location
