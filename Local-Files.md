@@ -422,6 +422,8 @@ To learn how to make your own maps go to the [Bubble Worlds](https://github.com/
  }
 ```
 
+Recommended frequency values are between 50 and 500 Hz while amplitudes are always normalized (0.0 to 1.0);
+
 ## 🎨Theme
 ### File naming and location
 A custom theme can be placed in `Theme\`.
