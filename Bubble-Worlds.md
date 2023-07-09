@@ -23,6 +23,7 @@ It will inevitably take some time for your brain to adapt to this new method of 
 # 🛠Technical information
 
 ## Glossary
+ - `sensor drift`: Bubble Worlds relies on the device's sensors to keep track of its orientation in space. Over time small errors accumulate resulting in the map "drifting". That doesn't really affect the gameplay as long as the user is not using contextual spatial cues as reference points. This is why closing one's eyes is recommended in the beginning.
  - `channel`: Output audio channel to magnet stimulator (ie: mono, left, right).
  - `layer`: The map's red, green, blue, and alpha layers that will be sampled.
  - `sample`: The set of values pulled from the layers for a user's position at time T.
