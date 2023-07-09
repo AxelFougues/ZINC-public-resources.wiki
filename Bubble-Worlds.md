@@ -11,6 +11,15 @@ This feature, in conjunction with a [Lodestone](https://github.com/AxelFougues/L
 
 - Imagine yourself inside a big sphere, of which you are touching the interior. Slowly move your arm around your shoulder (keeping it extended). Close your eyes and focus on what you're sensing. Map out a small area, get your bearings then move on. You're doing it!
 
+## Helpful tips
+It will inevitably take some time for your brain to adapt to this new method of navigation. It's called brain plasticity and can vary from one person to another. There's no better way to get there than to train, here are some tips to optimize your training:
+
+- Close your eyes. Avoid using your surroundings or the on-screen visualizers as references. Rather try to form a mental map of what you're feeling. This will also make "sensor drift" much less noticeable.
+
+- Start small. Open a simple map and try to follow the contour of basic solid shapes. Try to guess what the shape is, making it a game is much more fun. Once you're good at it you can move on to navigating gradients for example.
+
+- Try navigating unconsciously. Similarly to playing an instrument, you know you've learned when you can focus on something else while doing it. Load a maze map and aimlessly navigate it while having a conversation, listening to a podcast, or watching a youtube video. Unlocking this ability is a huge step forward! A portion of your brain is now specialized in understanding spatial sensing.
+
 # 🛠Technical information
 
 ## Glossary
