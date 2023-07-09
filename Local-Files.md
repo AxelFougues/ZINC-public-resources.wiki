@@ -339,7 +339,7 @@ To learn how to make your own maps go to the [Bubble Worlds](https://github.com/
    "properties":[
       {
          "directional":false,
-         "globalAmplitudeEffect":1,
+         "globalAmplitudeEffect":0,
          "sineAmplitudeEffect":0,
          "sineFrequencyEffect":0,
          "squareAmplitudeEffect":0,
@@ -348,17 +348,20 @@ To learn how to make your own maps go to the [Bubble Worlds](https://github.com/
          "sawFrequencyEffect":0,
          "ampModFrequencyEffect":0,
          "freqModfrequencyEffect":0,
-         "freqModIntensityEffect":0,
-         "baseGlobalAmplitude":0.0,
-         "baseSineAmplitude":1.0,
-         "baseSineFrequency":200.0,
-         "baseSquareAmplitude":0.0,
-         "baseSquareFrequency":0.0,
-         "baseSawAmplitude":0.0,
-         "baseSawFrequency":0.0,
-         "baseAmpModFrequency":0.0,
-         "baseFreqModfrequency":0.0,
-         "baseFreqModIntensity":0.0
+         "freqModIntensityEffect":0
+      },
+      {
+         "directional":false,
+         "globalAmplitudeEffect":0,
+         "sineAmplitudeEffect":0,
+         "sineFrequencyEffect":0,
+         "squareAmplitudeEffect":0,
+         "squareFrequencyEffect":0,
+         "sawAmplitudeEffect":0,
+         "sawFrequencyEffect":0,
+         "ampModFrequencyEffect":0,
+         "freqModfrequencyEffect":0,
+         "freqModIntensityEffect":0
       },
       {
          "directional":false,
@@ -371,21 +374,11 @@ To learn how to make your own maps go to the [Bubble Worlds](https://github.com/
          "sawFrequencyEffect":0,
          "ampModFrequencyEffect":0,
          "freqModfrequencyEffect":0,
-         "freqModIntensityEffect":0,
-         "baseGlobalAmplitude":0.0,
-         "baseSineAmplitude":1.0,
-         "baseSineFrequency":200.0,
-         "baseSquareAmplitude":0.0,
-         "baseSquareFrequency":0.0,
-         "baseSawAmplitude":0.0,
-         "baseSawFrequency":0.0,
-         "baseAmpModFrequency":0.0,
-         "baseFreqModfrequency":0.0,
-         "baseFreqModIntensity":0.0
+         "freqModIntensityEffect":0
       },
       {
          "directional":false,
-         "globalAmplitudeEffect":1,
+         "globalAmplitudeEffect":0,
          "sineAmplitudeEffect":0,
          "sineFrequencyEffect":0,
          "squareAmplitudeEffect":0,
@@ -394,49 +387,28 @@ To learn how to make your own maps go to the [Bubble Worlds](https://github.com/
          "sawFrequencyEffect":0,
          "ampModFrequencyEffect":0,
          "freqModfrequencyEffect":0,
-         "freqModIntensityEffect":0,
-         "baseGlobalAmplitude":0.0,
-         "baseSineAmplitude":1.0,
-         "baseSineFrequency":200.0,
-         "baseSquareAmplitude":0.0,
-         "baseSquareFrequency":0.0,
-         "baseSawAmplitude":0.0,
-         "baseSawFrequency":0.0,
-         "baseAmpModFrequency":0.0,
-         "baseFreqModfrequency":0.0,
-         "baseFreqModIntensity":0.0
-      },
-      {
-         "directional":false,
-         "globalAmplitudeEffect":1,
-         "sineAmplitudeEffect":0,
-         "sineFrequencyEffect":0,
-         "squareAmplitudeEffect":0,
-         "squareFrequencyEffect":0,
-         "sawAmplitudeEffect":0,
-         "sawFrequencyEffect":0,
-         "ampModFrequencyEffect":0,
-         "freqModfrequencyEffect":0,
-         "freqModIntensityEffect":0,
-         "baseGlobalAmplitude":0.0,
-         "baseSineAmplitude":1.0,
-         "baseSineFrequency":200.0,
-         "baseSquareAmplitude":0.0,
-         "baseSquareFrequency":0.0,
-         "baseSawAmplitude":0.0,
-         "baseSawFrequency":0.0,
-         "baseAmpModFrequency":0.0,
-         "baseFreqModfrequency":0.0,
-         "baseFreqModIntensity":0.0
+         "freqModIntensityEffect":0
       }
-   ]
+   ],
+   "baseSignal":{
+      "globalAmplitude":0.0,
+      "sineAmplitude":1.0,
+      "sineFrequency":200.0,
+      "squareAmplitude":0.0,
+      "squareFrequency":0.0,
+      "sawAmplitude":0.0,
+      "sawFrequency":0.0,
+      "ampModFrequency":0.0,
+      "freqModFrequency":0.0,
+      "freqModAmplitude":0.0
+   }
 }
 ```
 
  - `properties`: The sets of properties for Red, Green, Blue and Alph layers in that order.
  - `directional`: Should the layer be sampled using directionality or simply by value, see [Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Bubble-Worlds) page.
  - `[X]Effect`: The type of effect function that will be applied to the X parameter by the layer sample, see [Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Bubble-Worlds) page.
-- `base[X]`: The default value X parameter should hold while not effected.
+- `baseSignal`: The default parameters the output should hold while not being effected.
 
 **Effect Types (Functions)**
 ```csharp
