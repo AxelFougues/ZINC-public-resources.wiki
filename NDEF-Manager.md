@@ -6,7 +6,7 @@
 
 # 🛠Technical information
 
-## NDEF type support
+## Read NDEF type support
  - 🟥: No support
  - 🔜: Under development
  - ☑️: Untested
