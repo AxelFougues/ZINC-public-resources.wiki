@@ -12,20 +12,20 @@
  - ☑️: Untested
  - ✅: Tested 
 ### Mifare Ultralight
- - ☑️ NTAG 210μ NT2L1001 (untested)
- - ☑️ NTAG 210μ NT2H1001 (untested)
- - ☑️ NTAG 210  (untested)
- - ☑️ NTAG 212 (untested)
+ - ☑️ NTAG 210μ NT2L1001
+ - ☑️ NTAG 210μ NT2H1001
+ - ☑️ NTAG 210
+ - ☑️ NTAG 212
  - ✅ NTAG 213
- - ☑️ NTAG 213F (untested) 
- - ☑️ NTAG 213TT (untested)
+ - ☑️ NTAG 213F 
+ - ☑️ NTAG 213TT
  - ✅ NTAG 215
  - ✅ NTAG 216
- - ☑️ NTAG 216F (untested) 
- - ☑️ NTAG 223 DNA (untested)
- - ☑️ NTAG223 DNA SD (untested)
- - ☑️ NTAG224 DNA (untested)
- - ☑️ NTAG224 DNA SD (untested)
+ - ☑️ NTAG 216F
+ - ☑️ NTAG 223 DNA
+ - ☑️ NTAG223 DNA SD
+ - ☑️ NTAG224 DNA
+ - ☑️ NTAG224 DNA SD
  - ✅ NTAG I2C 1k
  - ✅ NTAG I2C 2k
  - ✅ NTAG I2C plus 1k
