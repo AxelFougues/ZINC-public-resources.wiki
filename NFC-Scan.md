@@ -32,7 +32,7 @@
  - ✅ NTAG I2C plus 2k
 
 ### Older Ultralight NTAG
- - ➕ MIFARE Ultralight (recognized, raw content empty)
+ - 🔳 MIFARE Ultralight (recognized, raw content empty with flipper emulation)
  - ➕ MIFARE Ultralight C
  - ✅ NTAG 203
 
