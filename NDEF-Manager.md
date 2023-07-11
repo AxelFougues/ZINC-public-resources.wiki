@@ -13,7 +13,7 @@
  - ✅: Tested 
 
 ### TNF_WELL_KNOWN
- - ✅ RTD_TEXT
+ - ✅ RTD_TEXT (partial language encoding)
  - ✅ RTD_URI
  - 🔜 RTD_ALTERNATIVE_CARRIER
  - 🔜 RTD_HANDOVER_CARRIER
@@ -27,4 +27,4 @@
  - ✅ TNF_ABSOLUTE_URI
  - 🔜 TNF_EXTERNAL_TYPE
  - ✅ TNF_UNKNOWN
- - 🔜 TNF_UNCHANGED
+ - 🟥 TNF_UNCHANGED
