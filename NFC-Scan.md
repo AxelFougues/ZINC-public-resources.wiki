@@ -11,7 +11,7 @@
  - 🔜: Under development
  - ☑️: Untested
  - ✅: Tested 
-### Ultralight NTAG
+### Mifare Ultralight
  - ☑️ NTAG 210μ NT2L1001 (untested)
  - ☑️ NTAG 210μ NT2H1001 (untested)
  - ☑️ NTAG 210  (untested)
@@ -30,10 +30,14 @@
  - ✅ NTAG I2C 2k
  - ✅ NTAG I2C plus 1k
  - ✅ NTAG I2C plus 2k
+ - 🔜 Mifare Ultralight EV1 11
+ - 🔜 Mifare Ultralight EV1 H11
+ - 🔜 Mifare Ultralight EV1 21
+ - 🔜 Mifare Ultralight EV1 H21
 
-### Older Ultralight NTAG
+### Older (pre-GetVersion) Mifare Ultralight
  - ☑️ MIFARE Ultralight (recognized, raw content empty with flipper emulation)
  - ☑️ MIFARE Ultralight C
  - ✅ NTAG 203
 
-### Classic NTAG
+### Mifare Classic
