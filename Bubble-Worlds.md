@@ -32,7 +32,7 @@ It will inevitably take some time for your brain to adapt to this new method of 
 ## Map construction
 Bubble World maps are encoded in .png images. The RGBA channels are treated separately.
 
-To create a map you must provide a 2:1 (recommended 2048*1024px) RGBA texture in PNG format. The file's name will be used as a display name within the app.
+To create a map you must provide a 2:1 (recommended 2048*1024px) RGBA texture in PNG format. The file's name should preferably be in [camelCase](https://en.wikipedia.org/wiki/Camel_case) and will be processed as a display name within the app.
 This flat texture will be mapped to a sphere and wrapping your head around the distortions that that implies can be hard. I recommend using a 360° editing tool such as [PanoPainter (free)](https://panopainter.com/) to create your image. I also recommend working with separate layers for red, green, and blue and an additional black for the alpha channel.
 
 **Spherical mapping distortion example**
