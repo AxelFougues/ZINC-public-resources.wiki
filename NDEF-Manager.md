@@ -11,7 +11,7 @@
  - ☑️: Untested
  - ✅: Tested 
 
-## **Read **NDEF type support
+## Read NDEF type support
 ### TNF_WELL_KNOWN
  - ✅ RTD_TEXT (partial language encoding)
  - ✅ RTD_URI
@@ -29,7 +29,7 @@
  - ✅ TNF_UNKNOWN
  - 🟥 TNF_UNCHANGED
 
-## **Write **NDEF type support
+## Write NDEF type support
 ### TNF_WELL_KNOWN
  - 🔜 RTD_TEXT (partial language encoding)
  - 🔜 RTD_URI
