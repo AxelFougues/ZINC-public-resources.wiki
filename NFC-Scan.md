@@ -3,6 +3,9 @@
 
 # 🕹Tutorial
 
+ - Open up NFC Scan, scan your tag and there you go!
+
+ - In the results you'll see three tabs. One general information about the chip. The second is the raw memory content (everything that's accessible). The final one contains read performance data.
 
 # 🛠Technical information
 
