@@ -25,3 +25,4 @@ ___
 - [Graph and Chart - Lite Edition](https://assetstore.unity.com/packages/tools/gui/graph-and-chart-lite-edition-148497) by [BitSplash Interactive](https://assetstore.unity.com/publishers/25730)
 - [Cross-Platform Native Plugins : Essential Kit (Mobile - iOS & Android)](https://assetstore.unity.com/packages/tools/integration/cross-platform-native-plugins-essential-kit-mobile-ios-android-140111) by [Voxel Busters Interactive](https://assetstore.unity.com/publishers/11527)
 - [Unity-UIGradient](https://github.com/azixMcAze/Unity-UIGradient) by [azixMcAze](https://github.com/azixMcAze/Unity-UIGradient/commits?author=azixMcAze)
+- [SoftMaskForUGUI](https://github.com/mob-sakai/SoftMaskForUGUI) by [mob-sakai](https://github.com/mob-sakai)
