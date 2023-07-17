@@ -9,7 +9,7 @@
 ### ⚡️[Power Scan](https://github.com/AxelFougues/ZINC-public-resources/wiki/Power-Scan)
 ### 📡[NFC Scan](https://github.com/AxelFougues/ZINC-public-resources/wiki/NFC-Scan)
 ### 🗄[NDEF Manager](https://github.com/AxelFougues/ZINC-public-resources/wiki/NDEF-Manager)
-
+### 🛍️[ZINC Shop](https://github.com/AxelFougues/ZINC-public-resources/wiki/ZINC-Shop)
 ___
 
 # ⚙️Customization, data export, and file management
