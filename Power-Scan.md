@@ -5,13 +5,13 @@
 
 
 # 🛠Technical information
-## Chip support
+## Reference
  - 🟥: No support
  - 🔜: Under development
  - ☑️: Untested
  - ✅: Tested 
 
-### Support states
+### Support
  - ✅ NFC A
     - ☑️ Mifare Classic
     - ☑️ Mifare Ultralight
