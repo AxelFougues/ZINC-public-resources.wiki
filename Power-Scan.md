@@ -14,7 +14,7 @@
 ### Support
  - 🟥 Mo chip (xLED)
  - ✅ NFC A 
-    - 🔜 Mifare Classic
+    - ☑️ Mifare Classic
     - ✅ Mifare Ultralight (xSIID)
  - 🔜 NFC B
  - 🔜 NFC F
