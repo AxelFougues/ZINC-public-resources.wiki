@@ -11,7 +11,7 @@
  - ☑️: Untested
  - ✅: Tested 
 
-
+### Support states
  - ✅ NFC A
     - ☑️ Mifare Classic
     - ☑️ Mifare Ultralight
