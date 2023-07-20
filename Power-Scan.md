@@ -5,16 +5,17 @@
 
 
 # 🛠Technical information
-## Reference
+## Chip Support
  - 🟥: No support
  - 🔜: Under development
  - ☑️: Untested
  - ✅: Tested 
 
 ### Support
- - ✅ NFC A
-    - ☑️ Mifare Classic
-    - ☑️ Mifare Ultralight
+ - 🟥 Mo chip (xLED)
+ - ✅ NFC A 
+    - 🔜 Mifare Classic
+    - ✅ Mifare Ultralight (xSIID)
  - 🔜 NFC B
  - 🔜 NFC F
  - 🔜 NFC V
