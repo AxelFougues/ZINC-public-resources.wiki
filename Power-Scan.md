@@ -5,3 +5,16 @@
 
 
 # 🛠Technical information
+## Chip support
+ - 🟥: No support
+ - 🔜: Under development
+ - ☑️: Untested
+ - ✅: Tested 
+
+
+ - ✅ NFC A
+    - ☑️ Mifare Classic
+    - ☑️ Mifare Ultralight
+ - 🔜 NFC B
+ - 🔜 NFC F
+ - 🔜 NFC V
