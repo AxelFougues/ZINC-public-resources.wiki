@@ -55,6 +55,6 @@
  - 🔜 MIFARE Mini 0.3K (Missing Datasheet)
 
 ### DESFire & NTAG4xx (Type 4)
- - 🔜 NTAG 413 DNA
+ - 🟥 NTAG 413 DNA (Missing Datasheet)
  - 🟥 NTAG 424 DNA (Missing Datasheet)
  - 🟥 NTAG 424 DNA TT (Missing Datasheet)
