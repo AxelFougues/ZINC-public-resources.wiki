@@ -14,7 +14,7 @@
  - 🔜: Under development
  - ☑️: Untested
  - ✅: Tested 
-### Mifare Ultralight
+### Mifare Ultralight (Type 2)
  - ☑️ NTAG 210μ NT2L1001
  - ☑️ NTAG 210μ NT2H1001
  - ☑️ NTAG 210
@@ -38,9 +38,17 @@
  - 🔜 Mifare Ultralight EV1 21
  - 🔜 Mifare Ultralight EV1 H21
 
-### Older (pre-GetVersion) Mifare Ultralight
+### Older (pre-GetVersion) Mifare Ultralight (Type 2)
  - ☑️ MIFARE Ultralight (recognized, raw content empty with flipper emulation)
  - ☑️ MIFARE Ultralight C
  - ✅ NTAG 203
 
-### Mifare Classic
+### Mifare Classic (Type 5)
+ - 🔜 NTAG 413 DNA
+ - 🔜 NTAG 424 DNA
+ - 🔜 NTAG 424 DNA TT
+ - 🔜 MIFARE Classic EV1 1k
+ - 🔜 MIFARE Classic EV1 4k
+
+### DESFire (Type 4)
+ 
