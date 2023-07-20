@@ -33,22 +33,28 @@
  - ✅ NTAG I2C 2k
  - ✅ NTAG I2C plus 1k
  - ✅ NTAG I2C plus 2k
- - 🔜 Mifare Ultralight EV1 11
- - 🔜 Mifare Ultralight EV1 H11
- - 🔜 Mifare Ultralight EV1 21
- - 🔜 Mifare Ultralight EV1 H21
+ - ☑️ MIFARE Ultralight EV1 11
+ - ☑️ MIFARE Ultralight EV1 H11
+ - ☑️ MIFARE Ultralight EV1 21
+ - ☑️ MIFARE Ultralight EV1 H21
+ - ☑️ MIFARE Ultralight Nano
 
 ### Older (pre-GetVersion) Mifare Ultralight (Type 2)
  - ☑️ MIFARE Ultralight (recognized, raw content empty with flipper emulation)
  - ☑️ MIFARE Ultralight C
+ - ☑️ MIFARE Ultralight AES
  - ✅ NTAG 203
+ - 🟥 MIFARE Hospitality (Detected but not implemented. Missing Datasheet)
 
 ### Mifare Classic (Type 5)
- - 🔜 NTAG 413 DNA
- - 🔜 NTAG 424 DNA
- - 🔜 NTAG 424 DNA TT
  - 🔜 MIFARE Classic EV1 1k
  - 🔜 MIFARE Classic EV1 4k
+ - 🔜 MIFARE Classic 1k
+ - (🟥☑️) MIFARE Classic 2k (Is referenced in some docs but seems to not exist. It is implemented nevertheless. Missing Datasheet)
+ - 🔜 MIFARE Classic 4k
+ - 🔜 MIFARE Mini 0.3K (Missing Datasheet)
 
-### DESFire (Type 4)
- 
+### DESFire & NTAG4xx (Type 4)
+ - 🔜 NTAG 413 DNA
+ - 🟥 NTAG 424 DNA (Missing Datasheet)
+ - 🟥 NTAG 424 DNA TT (Missing Datasheet)
