@@ -39,7 +39,7 @@
  - ☑️ MIFARE Ultralight EV1 21
  - ☑️ MIFARE Ultralight EV1 H21
  - ☑️ MIFARE Ultralight Nano
-#### Older (pre-GetVersion) Mifare Ultralight (Type 2)
+#### Older (pre-GetVersion) Mifare Ultralight
  - ☑️ MIFARE Ultralight (recognized, raw content empty with flipper emulation)
  - ☑️ MIFARE Ultralight C
  - ☑️ MIFARE Ultralight AES
