@@ -47,12 +47,12 @@
  - 🟥 MIFARE Hospitality (Detected but not implemented. Missing Datasheet)
 
 ### Mifare Classic (ISO 14443 A)
- - 🔜 MIFARE Classic EV1 1k
- - 🔜 MIFARE Classic EV1 4k
- - 🔜 MIFARE Classic 1k
+ - 🔜 MIFARE Classic EV1 1k (Missing Datasheet)
+ - 🔜 MIFARE Classic EV1 4k (Missing Datasheet)
+ - ☑️ MIFARE Classic 1k
  - (🟥☑️) MIFARE Classic 2k (Is referenced in some docs but seems to not exist. It is implemented nevertheless. Missing Datasheet)
- - 🔜 MIFARE Classic 4k
- - 🔜 MIFARE Mini 0.3K (Missing Datasheet)
+ - ☑️ MIFARE Classic 4k
+ - ☑️ MIFARE Mini 0.3K (Missing Datasheet)
 
 ### IsoDep (ISO 7816-4)
  - 🟥 NTAG 413 DNA (Missing Datasheet)
