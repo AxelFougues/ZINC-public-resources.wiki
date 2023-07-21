@@ -14,7 +14,8 @@
  - 🔜: Under development
  - ☑️: Untested
  - ✅: Tested 
-### Mifare Ultralight (Type 2)
+
+### Mifare Ultralight (ISO 14443 A)
  - ☑️ NTAG 210μ NT2L1001
  - ☑️ NTAG 210μ NT2H1001
  - ☑️ NTAG 210
@@ -38,15 +39,14 @@
  - ☑️ MIFARE Ultralight EV1 21
  - ☑️ MIFARE Ultralight EV1 H21
  - ☑️ MIFARE Ultralight Nano
-
-### Older (pre-GetVersion) Mifare Ultralight (Type 2)
+#### Older (pre-GetVersion) Mifare Ultralight (Type 2)
  - ☑️ MIFARE Ultralight (recognized, raw content empty with flipper emulation)
  - ☑️ MIFARE Ultralight C
  - ☑️ MIFARE Ultralight AES
  - ✅ NTAG 203
  - 🟥 MIFARE Hospitality (Detected but not implemented. Missing Datasheet)
 
-### Mifare Classic (Type 5)
+### Mifare Classic (ISO 14443 A)
  - 🔜 MIFARE Classic EV1 1k
  - 🔜 MIFARE Classic EV1 4k
  - 🔜 MIFARE Classic 1k
@@ -54,7 +54,21 @@
  - 🔜 MIFARE Classic 4k
  - 🔜 MIFARE Mini 0.3K (Missing Datasheet)
 
-### DESFire & NTAG4xx (Type 4)
+### IsoDep (ISO 7816-4)
  - 🟥 NTAG 413 DNA (Missing Datasheet)
  - 🟥 NTAG 424 DNA (Missing Datasheet)
  - 🟥 NTAG 424 DNA TT (Missing Datasheet)
+
+### NFC A (ISO 14443-3A)
+
+### NFC B (ISO 14443-3B)
+
+### IsoDep (ISO 14443-4)
+ - SmartMX
+
+### NFC V (ISO 15693)
+
+### NFC F (JIS 6319-4)
+
+### NFC Barcode
+
