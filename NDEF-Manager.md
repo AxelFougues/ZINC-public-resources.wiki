@@ -59,6 +59,6 @@ Here you can scan, save contents, create contents and of course write it on your
  - ☑️ TNF_EMPTY
  - ☑️ TNF_MIME_MEDIA
  - ☑️ TNF_ABSOLUTE_URI
- - ☑️ TNF_EXTERNAL_TYPE
+ - ✅ TNF_EXTERNAL_TYPE
  - ☑️ TNF_UNKNOWN
  - 🟥 TNF_UNCHANGED
