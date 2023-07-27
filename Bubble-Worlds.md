@@ -28,6 +28,7 @@ It will inevitably take some time for your brain to adapt to this new method of 
  - `layer`: The map's red, green, blue, and alpha layers that will be sampled.
  - `sample`: The set of values pulled from the layers for a user's position at time T.
  - `layer properties`: Set of rules defining how a sample should be processed into haptic signals.
+ - `trigger`: A optional condition on the sampling that leads to the end of the experience with success or failure.
 
 ## Map construction
 Bubble World maps are encoded in .png images. The RGBA channels are treated separately.
@@ -54,7 +55,12 @@ Based on these same numbers here are some more approximations:
 
  1px = 5mm
 ```
+### Triggers and gamification
+You will notice a set of variables in the layer properties related to "triggers". These are meant to provide the map creator with optional win and loss conditions.
 
+Each layer can be parameterized to trigger loss or success when a minimum or maximum value is sampled on said layer. Not that this is applied on the raw sample before any processing is done to create an output. Hence there is no link between triggers and user output: a completely silent layer can be a trigger.
+
+When success is triggered, the rendering will continue for 1 second to allow any corresponding feedback to happen. At the end of this period, the exploration will end with a success message. The process is equivalent for the failure scenario.
 
 ## Rendering loop
 
