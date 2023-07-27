@@ -55,12 +55,6 @@ Based on these same numbers here are some more approximations:
 
  1px = 5mm
 ```
-### Triggers and gamification
-You will notice a set of variables in the layer properties related to "triggers". These are meant to provide the map creator with optional win and loss conditions.
-
-Each layer can be parameterized to trigger loss or success when a minimum or maximum value is sampled on said layer. Not that this is applied on the raw sample before any processing is done to create an output. Hence there is no link between triggers and user output: a completely silent layer can be a trigger.
-
-When success is triggered, the rendering will continue for 1 second to allow any corresponding feedback to happen. At the end of this period, the exploration will end with a success message. The process is equivalent for the failure scenario.
 
 ## Rendering loop
 
@@ -104,6 +98,12 @@ Setting `globalAmplitudeEffect `in layer 1 (green) properties to `linear` means 
 <img src="https://github.com/AxelFougues/ZINC-public-resources/blob/main/Resources/BubbleWorlds/EffectStep.png?raw=true" width="300">
 
 
+### Triggers and gamification
+You will notice a set of variables in the layer properties related to "triggers". These are meant to provide the map creator with optional win and loss conditions.
+
+Each layer can be parameterized to trigger loss or success when a minimum or maximum value is sampled on said layer. Not that this is applied on the raw sample before any processing is done to create an output. Hence there is no link between triggers and user output: a completely silent layer can be a trigger.
+
+When success is triggered, the rendering will continue for 1 second to allow any corresponding feedback to happen. At the end of this period, the exploration will end with a success message. The process is equivalent for the failure scenario.
 
 ## About spherical rendering and why?
 
