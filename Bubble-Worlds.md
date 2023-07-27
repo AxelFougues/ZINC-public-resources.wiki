@@ -39,6 +39,23 @@ This flat texture will be mapped to a sphere and wrapping your head around the d
 
 ![Spherical mapping illustration](https://github.com/AxelFougues/ZINC-public-resources/blob/main/Resources/BubbleWorlds/Sphere%20Mapping%20Illustration2.png?raw=true)
 
+### Dimensionality
+Initially, you might underestimate the vastness of a map. Let's go through some numbers:
+
+We know the user won't stick to a perfect sphere as they might initially pivot around the shoulder joint but at some point will need to turn around. We will approximate the radius of said sphere as the distance from the index fingertip to the center of the chest, for this example: 80cm. This creates a circumference of just over 5m so let's round it to that. 
+
+The map template [HorizonMeters](https://github.com/AxelFougues/ZINC-public-resources/blob/main/Resources/BubbleWorlds/HorizonMeters.png) available in this repo represents these 5 meters along the horizon.
+
+Based on these same numbers here are some more approximations:
+```
+ 360° = 5m
+
+ 1° = 5.6px = 1.3cm
+
+ 1px = 5mm
+```
+
+
 ## Rendering loop
 
 **Rendering process**
