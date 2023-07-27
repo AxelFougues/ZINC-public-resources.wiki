@@ -531,7 +531,11 @@ To learn how to make your own maps go to the [Bubble Worlds](https://github.com/
          "sawFrequencyEffect":0,
          "ampModFrequencyEffect":0,
          "freqModfrequencyEffect":0,
-         "freqModIntensityEffect":0
+         "freqModIntensityEffect":0,
+         "isFailure":false,
+         "isSuccess":false,
+         "triggerIsMax":true,
+         "needsEvaluation":false
       },
       {
          "directional":false,
@@ -545,6 +549,10 @@ To learn how to make your own maps go to the [Bubble Worlds](https://github.com/
          "ampModFrequencyEffect":0,
          "freqModfrequencyEffect":0,
          "freqModIntensityEffect":0
+         "isFailure":false,
+         "isSuccess":false,
+         "triggerIsMax":true,
+         "needsEvaluation":false
       },
       {
          "directional":false,
@@ -558,6 +566,10 @@ To learn how to make your own maps go to the [Bubble Worlds](https://github.com/
          "ampModFrequencyEffect":0,
          "freqModfrequencyEffect":0,
          "freqModIntensityEffect":0
+         "isFailure":false,
+         "isSuccess":false,
+         "triggerIsMax":true,
+         "needsEvaluation":false
       },
       {
          "directional":false,
@@ -571,6 +583,10 @@ To learn how to make your own maps go to the [Bubble Worlds](https://github.com/
          "ampModFrequencyEffect":0,
          "freqModfrequencyEffect":0,
          "freqModIntensityEffect":0
+         "isFailure":false,
+         "isSuccess":false,
+         "triggerIsMax":true,
+         "needsEvaluation":false
       }
    ],
    "baseSignal":{
@@ -589,8 +605,12 @@ To learn how to make your own maps go to the [Bubble Worlds](https://github.com/
 ```
 
  - `properties`: The sets of properties for Red, Green, Blue and Alph layers in that order.
- - `directional`: Should the layer be sampled using directionality or simply by value, see [Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Bubble-Worlds) page.
- - `[X]Effect`: The type of effect function that will be applied to the X parameter by the layer sample, see [Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Bubble-Worlds) page.
+     - `directional`: Should the layer be sampled using directionality or simply by value, see [Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Bubble-Worlds) page.
+     - `[X]Effect`: The type of effect function that will be applied to the X parameter by the layer sample, see [Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Bubble-Worlds) page.
+    - `isFailure`: Should this layer trigger a failure when conditions are met.
+    - `isSuccess`: Should this layer trigger a failure when conditions are met.
+    - `triggerIsMax`: If true a maximum value sample will trigger a success/failure. Otherwise a minimum value sample will trigger a success/failure.
+    - `needsEvaluation`: Enables trigger evaluation for this layer. Should be set to `isFailure OR isSuccess`.
 - `baseSignal`: The default parameters the output should hold while not being effected.
 
 **Effect Types (Functions)**
