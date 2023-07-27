@@ -105,6 +105,8 @@ Each layer can be parameterized to trigger loss or success when a minimum or max
 
 When success is triggered, the rendering will continue for 1 second to allow any corresponding feedback to happen. At the end of this period, the exploration will end with a success message. The process is equivalent for the failure scenario.
 
+If both `isSuccess` and `isFailure` are on (which should be avoided) failure will take precedence.
+
 ## About spherical rendering and why?
 
 Here is a little write-up on the idea of magnetic rendering on a player-centered sphere and why I chose that option:
