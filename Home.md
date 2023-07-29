@@ -8,6 +8,7 @@
 ### 🔮[Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Bubble-Worlds)
 ### ⚡️[Power Scan](https://github.com/AxelFougues/ZINC-public-resources/wiki/Power-Scan)
 ### 📡[NFC Scan](https://github.com/AxelFougues/ZINC-public-resources/wiki/NFC-Scan)
+### 🖥[NFC Terminal](https://github.com/AxelFougues/ZINC-public-resources/wiki/NFC-Terminal)
 ### 🗄[NDEF Manager](https://github.com/AxelFougues/ZINC-public-resources/wiki/NDEF-Manager)
 ### 🛍️[ZINC Shop](https://github.com/AxelFougues/ZINC-public-resources/wiki/ZINC-Shop)
 ___
