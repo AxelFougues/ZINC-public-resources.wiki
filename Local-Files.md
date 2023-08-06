@@ -3,7 +3,8 @@ ZINC local files can be found at `/storage/emulated/<userid>/Android/data/com.Az
 
 - [🛍Custom Products](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#custom-products)
 - [💉User Upgrades](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#user-upgrades)
-- [🗃 NDEF And NFC Scan Results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-ndef-and-nfc-scan-results)
+- [🔔Feed Subcscriptions](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#feed-subscriptions)
+- [🗃NDEF And NFC Scan Results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-ndef-and-nfc-scan-results)
 - [☝️Haptic Test Results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#haptic-test-results)
 - [🔮Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#bubble-worlds)
 - [🎨Theme](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#theme)
@@ -14,48 +15,86 @@ ZINC local files can be found at `/storage/emulated/<userid>/Android/data/com.Az
 Sources for the feed as well as the filters for those sources are fully customizable. Just modify the file at `UserData\FeedSubscriptions.JSON`.
 
 ### File structure example
+This is the default subscriptions file:
 ```json
 {
    "subscriptions":[
       {
+         "readableName":"Dangerous Things Forum",
          "rssUrl":"https://forum.dangerousthings.com/latest.rss",
          "categoryFilters":[
-            "Projects",
             "Dangerous Announcements",
             "DT Info",
-            "Community Projects"
+            "Community Projects",
+            "VivoKey Apex",
+            "Projects"
          ],
          "brands":[
             "Dangerous Things"
          ]
       },
       {
+         "readableName":"Biohack.me Forum",
          "rssUrl":"https://forum.biohack.me/index.php?p=/discussions/feed.rss",
          "categoryFilters":[
             "Announcements",
             "Magnets",
             "RFID/NFC",
             "Coatings, transdermals, other implants",
-            "Prosthetics, wearables, and haptics"
+            "Prosthetics, wearables, and haptics",
+            "Genetic and biology based mods",
+            "Supplements, pharmaceuticals, and nootropics"
          ],
          "brands":[
             "Biohack.me"
          ]
       },
       {
+         "readableName":"Walletmor",
          "rssUrl":"https://walletmor.com/blogs/news.atom",
          "categoryFilters":[
+            
          ],
          "brands":[
             "Walletmor"
+         ]
+      },
+      {
+         "readableName":"Vivokey",
+         "rssUrl":"https://vivokey.com/feed/",
+         "categoryFilters":[
+            
+         ],
+         "brands":[
+            "Vivokey"
+         ]
+      },
+      {
+         "readableName":"Dangerous Things Website",
+         "rssUrl":"https://dangerousthings.com/feed/",
+         "categoryFilters":[
+            
+         ],
+         "brands":[
+            "Dangerous Things"
+         ]
+      },
+      {
+         "readableName":"Dsruprive",
+         "rssUrl":"https://dsruptive.com/feed/",
+         "categoryFilters":[
+            
+         ],
+         "brands":[
+            "Dsruptive"
          ]
       }
    ]
 }
 ```
-
+ - `readableName`: The source name that will be displayed when necessary in the app
  - `rssUrl`: The RSS or Atom feed url of the source
- - `categoryFilters`: These filters will apply on the category field of the items coming from said source
+ - `categoryFilters`: These filters will apply on the category field of the items coming from said source, leave empty for no filtering
  - `brands`: A list of references to the `readableName` field of the internal brand database. Used to decorate feed items with icons representing the source.
 
 ## 🛍Custom Products
