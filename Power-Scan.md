@@ -1,18 +1,18 @@
 # 🔎About the feature
 
-When presented with a compatible NFC tag, Power Scan will connect and continuously communicate with it until the tag becomes out of reach. This keeps the phone's NFC field on continuously, providing maximum power to the tag and anything around it. Usually, this is used with tags with LEDs to keep the LED lit continuously.
+When presented with a compatible NFC tag, Power Scan will enter power mode and keep the NFC field on **maximum continuous power**. Once in power mode you can move your LED implant around and showcase it with an unprecedented range and brightness! Power mode will stop after 30 seconds for hardware and software safety.
 
 ### xLEDs and field detectors
-Some NFC LEDs like the xLED do not have an NFC chip onboard that Android is able to detect. Currently, these are not supported fully (will blink). We are actively looking for a solution to that, but it is mostly reliant on how much control the Android API gives us over the NFC hardware.
+Some NFC LEDs like the xLED do not have an NFC chip onboard that Android is able to detect. No worries, just use another NFC tag to trigger power mode and then you can bring your xLED into the field!
 
 # 🕹Tutorial
 - Open up Power Scan. It says "Scanning".
 
-- Approach your LED-equipped tag to read it. Once it says "Powering", connection has been established.
+- Approach your LED-equipped tag (or any tag) to trigger power mode. Once it says "Powering" you are good to go.
 
-- Keep the tag within read distance and the LED should stay powered.
+- Bring any NFC-LED within the field and the LED will stay powered and bright at a surprising range.
 
-- When you remove the tag, connection will be lost and you can start over.
+- After 30 seconds, power mode will automatically stop. If you haven't had enough you can go back to step 1 and try again.
 
 # 🛠Technical information
 ## Chip Support
@@ -22,10 +22,10 @@ Some NFC LEDs like the xLED do not have an NFC chip onboard that Android is able
  - ✅: Tested 
 
 ### Support
- - 🟥 Mo chip (xLED)
+ - ✅ No chip (**xLED**) needs to be triggered by an actual tag before use
  - ✅ NFC A 
     - ☑️ Mifare Classic
-    - ✅ Mifare Ultralight (xSIID)
+    - ✅ Mifare Ultralight (**xSIID**)
  - 🔜 NFC B
  - 🔜 NFC F
  - 🔜 NFC V
