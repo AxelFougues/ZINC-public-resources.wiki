@@ -461,10 +461,13 @@ Records saved in the NDEF Manager's record library can be found under `NDEFRecor
    "domainDataType":""
 }
 ```
+
 - `tnf`: Record type name format.
 - `recordType`: The record type. Represented in Integers for serialization purposes.
 - `payload`: Full record byte content. Represented in Integers for serialization purposes.
 - `recordID`: The record's ID. Represented in Integers for serialization purposes.
+
+Used in "simplified" records:
 
 - `simpleRecordType`: A predefined record type.
 - `text`: Record's text for appropriate record types.
