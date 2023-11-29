@@ -6,7 +6,7 @@ ZINC local files can be found at `/storage/emulated/<userid>/Android/data/com.Az
 - [🔔Feed Subcscriptions](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#feed-subscriptions)
 - [🗃NFC Scan Results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-nfc-scan-results)
 - [📒NDEF Scan Results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-ndef-scan-results)
-- [🧾NFC Records](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-ndef-records)
+- [🧾NDEF Records](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-ndef-records)
 - [☝️Haptic Test Results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#haptic-test-results)
 - [🔮Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#bubble-worlds)
 - [🎨Theme](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#theme)
