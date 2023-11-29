@@ -437,7 +437,7 @@ Records saved in the NDEF Manager's record library can be found under `NDEFRecor
 `NDEFRecord-[arbitrary unique index].JSON`
 
 ### File structure example
-```csharp
+```json
 {
    "tnf":1,
    "recordType":[
