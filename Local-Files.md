@@ -445,7 +445,6 @@ Records saved in the NDEF Manager's record library can be found under `NDEFRecor
    ],
    "payload":[
       4,
-      ...
       115
    ],
    "recordID":[
