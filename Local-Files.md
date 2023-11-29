@@ -4,7 +4,8 @@ ZINC local files can be found at `/storage/emulated/<userid>/Android/data/com.Az
 - [🛍Custom Products](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#custom-products)
 - [💉User Upgrades](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#user-upgrades)
 - [🔔Feed Subcscriptions](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#feed-subscriptions)
-- [🗃NDEF And NFC Scan Results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-ndef-and-nfc-scan-results)
+- [🧾NFC Scan Results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-nfc-scan-results)
+- [🗃NDEF Scan Results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-ndef-scan-results)
 - [☝️Haptic Test Results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#haptic-test-results)
 - [🔮Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#bubble-worlds)
 - [🎨Theme](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#theme)
@@ -259,10 +260,9 @@ enum UpgradeLocation {
    Other 
 }
 ```
-
-## 🗃 NDEF And NFC Scan Results
+## 🗃 NFC Scan Results
 ### File naming and location
-While saved NDEF scans and saved NFC scans share a common file structure they are saved and processed independently in `NDEFResults\` and `NFCResults\`.
+NFC scan results share a common file structure with [NDEF scan results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-ndef-scan-results). They are saved and processed in `NFCResults\`.
 The naming of the scan result files follows this pattern:
 
 `[NFCScan|NDEFScan]-[year]_[month]_[day]_[upgradeID|tagUID].JSON`
@@ -378,14 +378,7 @@ While the types and the date are purely indicative, the name must contain the up
         - `Success`: Did the NDEF scan succeed.
         - `Error`: Optional error message from the NDEF read.
         - `records`: List of NDEF records detected on the tag.
-            - `type`: Record type.
-            - `payload`: Full record byte content. Represented in Integers for serialization purposes.
-            - `uri`: Record's URI for appropriate record types.
-            - `text`: Record's text for appropriate record types.
-            - `languageCode`: Record's language tag for appropriate record types.
-            - `textEncoding`: Record's text encoding for appropriate record types. 0 - UTF8, 1 - UTF16.
-            - `mimeType`: Record's mime type for appropriate record types.
-            - `mimeData`: Record's mime byte data for appropriate record types. Represented in Integers for serialization purposes.
+            - See [NDEF records](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-ndef-records)
     - `rawContent`: Raw tag memory content, a list of sectors (NFC scan only).
         - `sector`: Sector index.
         - `content`: List of block within the sector.
@@ -416,20 +409,6 @@ public enum NFCTechnology {
     }
 ```
 
-**NDEF Record Type**
-```csharp
-public enum NDEFRecordType { 
-    ABSOLUTE_URI, 
-    EMPTY, 
-    EXTERNAL_TYPE, 
-    MIME_MEDIA, 
-    SMART_POSTER, 
-    TEXT, 
-    UNKNOWN, 
-    URI 
-}
-```
-
 **NDEF Read Error**
 ```csharp
 public enum NDEFReadError { 
@@ -439,6 +418,100 @@ public enum NDEFReadError {
     USER_CANCEL, 
     TIMEOUT, 
     NO_RECORDS 
+}
+```
+
+## 📒 NDEF Scan Results
+NDEF scan results share a common file structure with [NFC scan results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-nfc-scan-results). They are saved and processed in `NDEFResults\`. Only the latest result for each upgrade is saved.
+The naming of the scan result files follows this pattern:
+
+`NDEFScan-[upgradeID].JSON`
+
+### File structure example
+Same as [NFC scan results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-nfc-scan-results).
+
+## 🧾 NDEF Records
+Records saved in the NDEF Manager's record library can be found under `NDEFRecords\`. The naming of the record files follows this pattern:
+
+`NDEFRecord-[arbitrary unique index].JSON`
+
+### File structure example
+```csharp
+{
+   "tnf":1,
+   "recordType":[
+      85
+   ],
+   "payload":[
+      4,
+      ...
+      115
+   ],
+   "recordID":[
+      
+   ],
+   "simpleRecordType":5,
+   "text":"",
+   "languageCode":"",
+   "textEncoding":0,
+   "uri":"https://xyz.com",
+   "mimeType":"",
+   "packageName":"",
+   "domain":"",
+   "domainDataType":""
+}
+```
+- `tnf`: Record type name format.
+- `recordType`: The record type. Represented in Integers for serialization purposes.
+- `payload`: Full record byte content. Represented in Integers for serialization purposes.
+- `recordID`: The record's ID. Represented in Integers for serialization purposes.
+
+- `simpleRecordType`: A predefined record type.
+- `text`: Record's text for appropriate record types.
+- `uri`: Record's URI for appropriate record types.
+- `languageCode`: Record's language tag for appropriate record types.
+- `textEncoding`: Record's text encoding for appropriate record types. 0 - UTF8, 1 - UTF16.
+- `mimeType`: Record's mime type for appropriate record types.
+- `packageName`: Android package name for appropriate record types.
+- `domain`: Domain for appropriate record types.
+- `domainDataType`: Domain data type for appropriate record types.
+
+**Simple Record Type**
+```csharp
+public enum SimpleRecordType { 
+    None, 
+    Text, 
+    Application, 
+    External, 
+    Mime, 
+    URI 
+}
+```
+
+**Type Name Format**
+```csharp
+public enum SimpleRecordType { 
+    None, 
+    Text, 
+    Application, 
+    External, 
+    Mime, 
+    URI 
+}
+```
+
+**Language Code**
+```csharp
+public enum LanguageCode { 
+    en
+}
+```
+
+**Text Encoding**
+```csharp
+public enum TextEncoding { 
+    UTF8, 
+    UTF16 
 }
 ```
 
