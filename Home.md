@@ -5,6 +5,7 @@
 ### 🗞[Feed](https://github.com/AxelFougues/ZINC-public-resources/wiki/Feed)
 ### 🔎[Products](https://github.com/AxelFougues/ZINC-public-resources/wiki/Products)
 ### 🧲[Haptic Lab](https://github.com/AxelFougues/ZINC-public-resources/wiki/Haptic-Lab)
+### 📊[Haptic Analytics](https://github.com/AxelFougues/ZINC-public-resources/wiki/Haptic-Analytics)
 ### 🔮[Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Bubble-Worlds)
 ### ⚡️[Power Scan](https://github.com/AxelFougues/ZINC-public-resources/wiki/Power-Scan)
 ### 📡[NFC Scan](https://github.com/AxelFougues/ZINC-public-resources/wiki/NFC-Scan)
