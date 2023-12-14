@@ -38,7 +38,7 @@ BEFORE YOU START
 - Place your device down and get comfortable with your implant as close to the stimulator as possible without touching it.
 - Regular breaks are strongly recommended.
 For the test results to be reliable and optionally be shared please make sure you are NOT:
-- Within two week of implantation
+- Within two weeks of implantation
 - In an uncomfortable ambient temperature, too cold or too hot
 - Under the influence of any substance at any level. Including coffee, alcohol, drugs and strong medicine
 - Severely sick or injured, especially in the tested area
