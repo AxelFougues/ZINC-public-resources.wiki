@@ -3,7 +3,7 @@ This is where you manage, test, and study your upgrades! You can create a list o
 
 # 🕹Tutorial
 ## Adding your upgrades
-- Tap the "+" button to add an upgrade and select the corresponding product. If your product is not standard and listed there see you in the [Products](https://github.com/AxelFougues/ZINC-public-resources/wiki/Products) feature where you can expand the list with your own custom ones.
+- Tap the "+" button to add an upgrade and select the corresponding product. If your product is not standard and listed there then head to the [Products](https://github.com/AxelFougues/ZINC-public-resources/wiki/Products) feature where you can expand the list with your own custom ones.
 
 - You can now see your upgrade in the list. It has a default name. Tap it to open it and tap "Edit Upgrade". Here you can modify all the information about it by just tapping on the fields.
 
