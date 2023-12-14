@@ -94,10 +94,10 @@ Then the user is presented with the question:
 ```
 
 ### Frequency discrimination
-_In development._
+_Under development._
 
 ### Temporal discrimination
-_In development._
+_Under development._
 
 ## Haptic Test Results
 - Latest mode: Will display the latest result for each test and each wave type if available.
