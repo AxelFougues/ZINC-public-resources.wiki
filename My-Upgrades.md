@@ -104,7 +104,7 @@ _In development._
 
 - Average mode: Will average data per test and wave type from all results.
 
-- Optimized mode: _In development._
+- Optimized mode: _Under development._
 
 - Custom selection will limit the processed results to the selected ones.
 
