@@ -244,7 +244,7 @@ User Upgrades are listed in a unique file `UserData\MyUpgrades.JSON`.
 
 **Locations**
 
-```json
+```
  Body
     Head
        Face
