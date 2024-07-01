@@ -5,61 +5,37 @@ The naming of the test result files follows this pattern:
 
 `HapticTestResults\[upgradeID]\[Test_Type]_[WaveType]\[year]_[month]_[day]_[hours]_[seconds]([optional id]).JSON`
 
-Each file represents a single question (see Haptic Analytics.
+Each file represents a single question (see [Haptic Analytics](https://github.com/AxelFougues/ZINC-public-resources/wiki/Haptic-Analytics).
 
 ⚠️The file structure must be respected for ZINC to recognize the files properly.
 
 ### File structure example
 
-```json
+```json 
 {
-   "testType":1,
-   "waveType":2,
-   "userUpgrade":{
-      "id":"17a3a4b3d3bf0847600d8f4434bz7dd531f5c63e0",
-      "readableName":"Juniper",
-      "product":"Sense52",
-      "locationIndex":12,
-      "installDate":"06/10/2004"
-   },
-   "device":1,
-   "testFrequencies":[
-      50.0,
-      275.0,
-      50.0
-   ],
-   "testAmplitudes":[
-      1.0,
-      1.0,
-      1.0
-   ],
-   "testOffsets":[
-      0.17000000178813935,
-      0.30000000298023225,
-      0.15999999523162843
-   ],
-   "testResponses":[
-      "B",
-      "B",
-      "same"
-   ],
-   "testTruths":[
-      "B",
-      "B",
-      "B"
-   ]
+   "testType":0,
+   "waveType":0,
+   "timestamp":"2024_07_01_12_40",
+   "product":"Titan",
+   "upgradeId":"c4e...52026",
+   "amplitude":0.0,
+   "frequency":250.0,
+   "gap":0.0,
+   "duration":1.0,
+   "response":0
 }
 ```
 
- - `testType`: Type of test that was done.
- - `waveType`: Type of wave used for this test.
- - `userUpgrade`: The biomagnet being tested.
- - `device`: The lodestone or stimulation device used. 
- - `testFrequencies`: Frequency values tested, in order, for test types where applicable.
- - `testAmplitudes`: Amplitude values tested, in order, for test types where applicable.
- - `testOffsets`: Offset values tested, in order, for test types where applicable.
- - `testResponses`: User responses, in order.
- - `testTruths`: Correct responses, for test types where applicable.
+ - `testType`: Type of test for this question.
+ - `waveType`: Type of wave used for this question.
+- `timestamp`: Time when question answer was saved.
+ - `product`: The product name of the biomagnet being tested.
+- `upgradeId`: Unique id of the upgrade being tested.
+ - `frequecy`: Frequency value tested, for test types where applicable.
+ - `amplitude`: Amplitude value tested, for test types where applicable.
+ - `gap`: Gap value tested, for test types where applicable.
+ - `Duration`: Duration value tested, for test types where applicable.
+ - `response`: User response.
 
 **Possible responses**
 
@@ -92,13 +68,4 @@ enum TestWaveType {
    Square, 
    Saw 
 };
-```
-
-**Device types**
-
-```csharp
-enum LodestoneType { 
-   DIY, 
-   PICO 
-}
 ```
