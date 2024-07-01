@@ -96,7 +96,7 @@ To learn how to make your own maps go to the [Bubble Worlds](https://github.com/
 }
 ```
 
- - `properties`: The sets of properties for Red, Green, Blue and Alph layers in that order.
+ - `properties`: The sets of properties for Red, Green, Blue and Alpha layers in that order.
      - `directional`: Should the layer be sampled using directionality or simply by value, see [Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Bubble-Worlds) page.
      - `[X]Effect`: The type of effect function that will be applied to the X parameter by the layer sample, see [Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Bubble-Worlds) page.
     - `isFailure`: Should this layer trigger a failure when conditions are met.
