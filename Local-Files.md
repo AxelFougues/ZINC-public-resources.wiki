@@ -4,7 +4,7 @@ ZINC local files can be found at `/storage/emulated/<userid>/Android/data/com.Az
 - [🛍Custom Products](https://github.com/AxelFougues/ZINC-public-resources/wiki/Files-Custom-Products)
 - [💉User Upgrades](https://github.com/AxelFougues/ZINC-public-resources/wiki/Files-User-Upgrades)
 - [🔔Feed Subcscriptions](https://github.com/AxelFougues/ZINC-public-resources/wiki/Files-Feed-Subscriptions)
-- [🗃NFC Scan Results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-nfc-scan-results)
+- [🗃NFC Scan Results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Files-Nfc-Scan-Results)
 - [📒NDEF Scan Results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-ndef-scan-results)
 - [🧾NDEF Records](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-ndef-records)
 - [☝️Haptic Test Results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#%EF%B8%8Fhaptic-test-results)
@@ -169,10 +169,6 @@ public enum NDEFReadError {
     HAS_UNREADABLE_RECORDS, 
     UNKNOWN, 
     USER_CANCEL, 
-    TIMEOUT, 
-    NO_RECORDS 
-}
-```
 
 ## 📒 NDEF Scan Results
 NDEF scan results share a common file structure with [NFC scan results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#-nfc-scan-results). They are saved and processed in `NDEFResults\`. Only the latest result for each upgrade is saved.
