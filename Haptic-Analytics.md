@@ -47,10 +47,10 @@ Plots the strength in Teslas of your implant at the skin surface over time. Here
 # 🛠Technical information
 
 ## Haptic tests
-Tests are done in "questions": each question being composed of a stimulus followed by a user feedback.
-Questions have a test type, wave type, and the appropriate parameters.
+Tests are divided into "questions": each question being composed of a stimulus followed by a user feedback.
+Each question has a test type, wave type, and the appropriate parameters.
 
-Usually, the user will proceed to do a series of questions.
+Usually, the user will proceed to answer a series of questions.
 The user is instructed on the test requirements and guidelines:
 
 ```
@@ -59,30 +59,31 @@ BEFORE YOU START
 - Make sure your device's volume is all the way up
 - Place your device down and get comfortable with your implant as close to the stimulator as possible without touching it.
 - Regular breaks are strongly recommended.
+
 For the test results to be reliable and optionally be shared please make sure you are NOT:
 - Within two weeks of implantation
 - In an uncomfortable ambient temperature, too cold or too hot
 - Under the influence of any substance at any level. Including coffee, alcohol, drugs, and strong medicine
 - Severely sick or injured, especially in the tested area
 - Under extreme tiredness, stress, pregnancy, or other sense-altering states
+
 Test results will be saved and visible locally. They can be exported and can optionally be shared to a public database for science.
 ```
 
-A break can be taken in between each question and is recommended at regular intervals.
 For each question:
 - Wait for user to tap a "Ready" button
 - Render the haptic signal
-- Show the question and answer buttons. 
-- Wait for the user's choice.
+- Show the question and answer buttons
+- Wait for the user's choice
 
-Results are saved independently for each test type even when performed in a sequence.
+Results are saved independently for each question even when performed in a sequence.
 
 ### Amplitude discrimination
-A list of equally spaced amplitude values (number based on the user-selected granularity) is selected from the testable range.
+An amplitude value is selected from the testable range.
 
-A list of equally spaced frequency values (number based on the user-selected granularity) is selected from the testable range.
+A frequency value is selected from the testable range.
 
-Each frequency-amplitude pair is presented in random order as follows:
+The frequency-amplitude pair is presented as follows:
 `[0.5s no signal] [1s signal] [0.5s no signal]`
 
 Then the user is presented with the question:
@@ -91,20 +92,19 @@ Then the user is presented with the question:
 0 - "No"
 1 - "Yes"
 ```
-### Amplitude discrimination
-A list of equally spaced frequency values (number based on the user-selected granularity) is selected from the testable range.
 
-A list of offsets (number based on the user-selected granularity) is selected from the testable range.
+### Amplitude discrimination
+A frequency value is selected from the testable range.
+
+An offset is selected from the testable range.
 
 A fixed amplitude value (`MAX_AMPLITUDE - (MAX_OFFSET / 2)`) is selected.
 
-Each frequency-offset pair will be tested in random order.
-
-The test values are presented in random order as follows:
+The frequency-offset pair is presented in as follows:
 
 `[0.5s no signal] [1s amplitude + offset / 2] [1s no signal] [1s amplitude - offset / 2] [0.5s no signal]`
 
-or
+or (random):
 
 `[0.5s no signal] [1s amplitude - offset / 2] [1s no signal] [1s amplitude + offset / 2] [0.5s no signal]`
 
