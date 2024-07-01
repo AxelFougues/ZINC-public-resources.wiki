@@ -1,5 +1,10 @@
 # 📑Files
-ZINC local files can be found at `/storage/emulated/<userid>/Android/data/com.AzApps.ZINC/files` on most devices (some older phones might point to a location on the SD card if present). Some Android file explorers might hide these folders to protect your feelings or something. Try another file explorer app or use your PC.
+ZINC's local files can be found at `/storage/emulated/<userid>/Android/data/com.AzApps.ZINC/files` on most devices (some older phones might point to a location on the SD card if present). 
+
+Some Android file explorers might hide the contents of Android/Data to protect your feelings or something. Try another file explorer app or use your PC.
+
+These files contain all the relevant user information. They can safely be backed up by copying them elsewhere. They can also be transferred to another device with a fresh ZINC install.
+Deleting them will result in the loss of the corresponding data within the app.
 
 - [🛍Custom Products](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files-Custom-Products)
 - [💉User Upgrades](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files-User-Upgrades)
