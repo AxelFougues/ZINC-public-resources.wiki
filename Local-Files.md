@@ -10,10 +10,4 @@ ZINC local files can be found at `/storage/emulated/<userid>/Android/data/com.Az
 - [☝️Haptic Test Results](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files-Haptic-Test-Results)
 - [🔮Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files-Bubble-Worlds)
 - [🎨Theme](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files-Theme)
-- [📫Remote](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files#remote)
-
-
-## 📫Remote 
-Files in `Remote\` are extra content that has been synced from the web. For example, ZINC has an internal core database of products but if new products come out and ZINC is not ready to update then the new products can be added online and they will be pulled and merged automagically.
-
-⚠️Avoid modifying the files here as you could break things.
+- [📫Remote](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files-Remote)
