@@ -3,9 +3,11 @@
 
 The naming of the test result files follows this pattern:
 
-`HapticTestResults\[Test_Type]_[WaveType]-[year]_[month]_[day]-[upgradeID].JSON`
+`HapticTestResults\[upgradeID]\[Test_Type]_[WaveType]\[year]_[month]_[day]_[hours]_[seconds]([optional id]).JSON`
 
-While the types and the date are purely indicative, the name must contain the upgrade id to be properly processed by ZINC.
+Each file represents a single question (see Haptic Analytics.
+
+⚠️The file structure must be respected for ZINC to recognize the files properly.
 
 ### File structure example
 
