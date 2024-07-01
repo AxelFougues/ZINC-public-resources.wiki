@@ -31,8 +31,8 @@ Each file represents a single question (see [Haptic Analytics](https://github.co
 - `timestamp`: Time when question answer was saved.
  - `product`: The product name of the biomagnet being tested.
 - `upgradeId`: Unique id of the upgrade being tested.
- - `frequecy`: Frequency value tested, for test types where applicable.
  - `amplitude`: Amplitude value tested, for test types where applicable.
+ - `frequecy`: Frequency value tested, for test types where applicable.
  - `gap`: Gap value tested, for test types where applicable.
  - `Duration`: Duration value tested, for test types where applicable.
  - `response`: User response.
