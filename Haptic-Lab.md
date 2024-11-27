@@ -31,5 +31,3 @@ The signal generator is the main tool to use with your [Lodestones](https://gith
 - Set the Amplitude Modulation to 1Hz. Do you feel it pulsing?
 
 ℹ️ Have you tried sticking your finger in your ear while it's stimulated? Yes. Meat headphones!
-
-# 🛠Technical information
