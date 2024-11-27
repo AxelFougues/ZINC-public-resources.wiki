@@ -16,8 +16,8 @@ ___
 
 # ⚙️Customization, data export, and file management
 
-### 📁[Local Files](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files)
-### ☁️[Haptic Database](https://github.com/AxelFougues/ZINC-public-resources/wiki/Haptic-Database)
+### 📁[Your data / Local files](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files)
+### ☁️[Haptic Database (coming soon)](https://github.com/AxelFougues/ZINC-public-resources/wiki/Haptic-Database)
 
 ___
 
