@@ -5,5 +5,4 @@ All the data will be made public.
 Currently the feature isn't available but don't worry your results are saved locally and when the database goes online you will be able to contribute them!
 
 ## 🏗️Data structure
-### Test entries
-TBD
+Coming soon.
