@@ -11,7 +11,7 @@ If deleted, all user data will be lost and an empty one will be generated automa
 > This is the only file file that needs to transferred to a new device or backed up.
 
 ## 📑ZINC database
-All of ZINC's data is stored in a local SQLite database file `userLocalDB.db`. 
+All of ZINC's data is stored in a local SQLite database file `zincLocalDB.db`. 
 This file contains all the information that the app displays in the various features and modified with any free database tool like [SQLiteStudio](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://sqlitestudio.pl/&ved=2ahUKEwiDnv_t9PyJAxV9VaQEHTRlLSkQFnoECBgQAQ&usg=AOvVaw24fNkRBxqDCXPY9h6dgZ9t).
 This file will change and be overridden on each new update. If deleted it will automatically re-generate with the original data.
 The tables and fields in the ZINC database are self-explanatory and won't be listed here for now.
