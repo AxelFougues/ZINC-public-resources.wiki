@@ -2,22 +2,20 @@
 # 📱Features
 
 ### 👨‍🔬[My Upgrades](https://github.com/AxelFougues/ZINC-public-resources/wiki/My-Upgrades)
-### 🗞[Feed](https://github.com/AxelFougues/ZINC-public-resources/wiki/Feed)
 ### 🔎[Products](https://github.com/AxelFougues/ZINC-public-resources/wiki/Products)
-### 🧲[Haptic Lab](https://github.com/AxelFougues/ZINC-public-resources/wiki/Haptic-Lab)
+### 🌐[Community](https://github.com/AxelFougues/ZINC-public-resources/wiki/Community)
+### 🛍️[ZINC Shop](https://github.com/AxelFougues/ZINC-public-resources/wiki/ZINC-Shop)
 ### 📊[Haptic Analytics](https://github.com/AxelFougues/ZINC-public-resources/wiki/Haptic-Analytics)
+### 🧲[Haptic Lab](https://github.com/AxelFougues/ZINC-public-resources/wiki/Haptic-Lab)
 ### 🔮[Bubble Worlds](https://github.com/AxelFougues/ZINC-public-resources/wiki/Bubble-Worlds)
 ### ⚡️[Power Scan](https://github.com/AxelFougues/ZINC-public-resources/wiki/Power-Scan)
 ### 📡[NFC Scan](https://github.com/AxelFougues/ZINC-public-resources/wiki/NFC-Scan)
-### 🖥[NFC Terminal](https://github.com/AxelFougues/ZINC-public-resources/wiki/NFC-Terminal)
 ### 🗄[NDEF Manager](https://github.com/AxelFougues/ZINC-public-resources/wiki/NDEF-Manager)
-### 🛍️[ZINC Shop](https://github.com/AxelFougues/ZINC-public-resources/wiki/ZINC-Shop)
 ___
 
 # ⚙️Customization, data export, and file management
 
 ### 📁[Your data / Local files](https://github.com/AxelFougues/ZINC-public-resources/wiki/Your-data---Local-Files)
-### ☁️[Haptic Database (coming soon)](https://github.com/AxelFougues/ZINC-public-resources/wiki/Haptic-Database)
 
 ___
 
