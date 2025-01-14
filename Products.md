@@ -1,5 +1,6 @@
 # 🔎About the feature
-Here you can browse and manage augmentation products. The goal is to keep an updated database of discontinued and commercially available human augmentations. Don't worry though! DIY projects, custom builds and one-offs are not left behind: you can add to the list!
+Here you can browse and manage augmentation products. The goal is to keep an updated database of discontinued and commercially available human augmentations as well as augmentation tools and gadgets. 
+Don't worry though! DIY projects, custom builds and one-offs are not left behind: you can add your own to the list!
 
 # 🕹Tutorial
 ## Adding custom products
