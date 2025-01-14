@@ -21,6 +21,4 @@ The Products list is a nice way to browse your options but most importantly it i
 
 ⚠️ Deleting a product referenced by a user upgrade will result in the upgrade having an "Unknown" product. Test results won't be lost but they won't be visible until a product with the corresponding attributes is assigned.
 
-Products do not currently have a dedicated unique id. The readable name property is checked to be unique upon creation and serves this purpose.
-
 Learn how custom products are saved in [Local Files](https://github.com/AxelFougues/ZINC-public-resources/wiki/Local-Files)
