@@ -53,6 +53,39 @@ This file contains all the information that the app displays in the various feat
 This file will change and be overridden on each new update. If deleted it will automatically re-generate with the original data.
 The tables and fields in the ZINC database are self-explanatory and won't be listed here for now.
 
+### Structure
+
+DBVersion
+
+| ID | version |
+| ---- | --- |
+| int  | string |
+
+DBProduct
+
+| ID | readableName | url | imageURL | type | releaseDate | xSizeMM | ySizeMM | zSizeMM | tags | description | isCustom | customBrandName |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| int  | string | string | string | productType | dateTime | float | float | float | productTag | string | bool | string |
+
+DBBrand
+
+| ID | readableName | url |
+| --- | --- | --- |
+| int  | string | string |
+
+DBProduct_Brand
+
+| productId | brandId |
+| --- | --- |
+| int  | int|
+
+DBReference
+
+| ID | readableName | url | rss | author | tags |
+| --- | --- | --- | --- | --- | --- |
+| int  | string | string | string | string| referenceTags |
+
+
 
 ## Database format specifications
 
@@ -64,6 +97,7 @@ The tables and fields in the ZINC database are self-explanatory and won't be lis
 - textEncoding: `UTF8/UTF16`
 - simpleRecordType: `None/Text/Application/External/Mime/URI`
 - languageCode: `en`
+- referenceTags: `none/wiki,news,social,media,blog,data,map,vendor,tool`
 
 ## 🔮Bubble Worlds
 ### File naming and location
