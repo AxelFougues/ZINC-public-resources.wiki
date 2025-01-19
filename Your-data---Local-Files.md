@@ -2,12 +2,6 @@ Adding your own content to some of ZINC's features (like custom game levels) req
 
 > Some Android file explorers might hide the contents of Android/Data to protect your feelings or something. Try another file explorer app or use your PC.
 
-### Database format specifications
-
-- bool: 0/1
-- dateTime: yyyy-MM-dd hh:mm:ss
-- productType: 
-
 ## 📑User database
 All user generated data is stored in a local SQLite database file `userLocalDB.db`. 
 This file contains all the user information that the app needs to store and can be opened, read and modified with any free database tool like [SQLiteStudio](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://sqlitestudio.pl/&ved=2ahUKEwiDnv_t9PyJAxV9VaQEHTRlLSkQFnoECBgQAQ&usg=AOvVaw24fNkRBxqDCXPY9h6dgZ9t). Although we do not recommend modifying the data unless you understand what you are doing.
@@ -20,8 +14,14 @@ If deleted, all user data will be lost and an empty one will be generated automa
 DBVersion
 
 | ID | version |
-| ---- | ----- |
+| ---- | --- |
 | int  | string |
+
+DBPoints
+
+| ID | points |
+| ---- | --- |
+| int  | int |
 
 DBUpgrade
 
@@ -31,16 +31,39 @@ DBUpgrade
 
 DBProduct
 
-| ID | readableName | url | imageURL | type | releaseDate | xSizeMM | ySizeMM | zSizeMM | description |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| int  | string | string | string | productType | dateTime | float | float | float | string |
+| ID | readableName | url | imageURL | type | releaseDate | xSizeMM | ySizeMM | zSizeMM | tags | description | isCustom | customBrandName |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| int  | string | string | string | productType | dateTime | float | float | float | productTag | string | bool | string |
 
+DBHapticTestEntry
+
+| ID | test | wave | timestamp | upgradeId | priority | completions | amplitude | frequency | gap | duration |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| int  | testType | waveType | dateTime | int | int | int | float | float | float | float |
+
+DBNdefRecord
+
+| ID | tnf | domainDataType | domain | mimeType | uri | textEncoding | packageName | text | simpleRecordType | recordID | payload | recordType | languageCode |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| int  | typeNameFormat| string | string | string | string | textEncoding | string | string | simpleRecordType | hex | hex | hex | languageCode |
 
 ## 📑ZINC database
 All of ZINC's data is stored in a local SQLite database file `zincLocalDB.db`. 
 This file contains all the information that the app displays in the various features and modified with any free database tool like [SQLiteStudio](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://sqlitestudio.pl/&ved=2ahUKEwiDnv_t9PyJAxV9VaQEHTRlLSkQFnoECBgQAQ&usg=AOvVaw24fNkRBxqDCXPY9h6dgZ9t).
 This file will change and be overridden on each new update. If deleted it will automatically re-generate with the original data.
 The tables and fields in the ZINC database are self-explanatory and won't be listed here for now.
+
+
+## Database format specifications
+
+- bool: `0/1`
+- dateTime: `yyyy-MM-dd hh:mm:ss`
+- productType: `subdermal/wearable/transdermal/mod/prosthetic/accessory/implement/other`
+- productTag: `none/LF,HF,led,glow,magnet,sensor,payment,esthetic,medical,software,hardware`
+- typeNameFormat: `EMPTY/WELL_KNOWN/MIME/ABSOLUTE_URI/EXTERNAL/UNKOWN`
+- textEncoding: `UTF8/UTF16`
+- simpleRecordType: `None/Text/Application/External/Mime/URI`
+- languageCode: `en`
 
 ## 🔮Bubble Worlds
 ### File naming and location
