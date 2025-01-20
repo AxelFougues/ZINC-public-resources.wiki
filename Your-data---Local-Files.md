@@ -33,7 +33,7 @@ DBProduct
 
 | ID | readableName | url | imageURL | type | releaseDate | xSizeMM | ySizeMM | zSizeMM | tags | description | isCustom | customBrandName |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| int  | string | string | string | productType | dateTime | float | float | float | productTag | string | bool | string |
+| int  | string | string | string | productType | dateTime | float | float | float | productTags | string | bool | string |
 
 DBHapticTestEntry
 
@@ -65,7 +65,7 @@ DBProduct
 
 | ID | readableName | url | imageURL | type | releaseDate | xSizeMM | ySizeMM | zSizeMM | tags | description | isCustom | customBrandName |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| int  | string | string | string | productType | dateTime | float | float | float | productTag | string | bool | string |
+| int  | string | string | string | productType | dateTime | float | float | float | productTags | string | bool | string |
 
 DBBrand
 
@@ -218,94 +218,7 @@ To learn how to make your own maps go to the [Bubble Worlds](https://github.com/
  }
 ```
 
-Recommended frequency values are between 50 and 500 Hz while amplitudes are always normalized (0.0 to 1.0);
-
-## 🧾 NDEF Records
-Records saved in the NDEF Manager's record library can be found under `NDEFRecords\`. The naming of the record files follows this pattern:
-
-`NDEFRecord-[arbitrary unique index].JSON`
-
-### File structure example
-```json
-{
-   "tnf":1,
-   "recordType":[
-      85
-   ],
-   "payload":[
-      4,
-      115
-   ],
-   "recordID":[
-      
-   ],
-   "simpleRecordType":5,
-   "text":"",
-   "languageCode":"",
-   "textEncoding":0,
-   "uri":"https://xyz.com",
-   "mimeType":"",
-   "packageName":"",
-   "domain":"",
-   "domainDataType":""
-}
-```
-
-- `tnf`: Record type name format.
-- `recordType`: The record type. Represented in Integers for serialization purposes.
-- `payload`: Full record byte content. Represented in Integers for serialization purposes.
-- `recordID`: The record's ID. Represented in Integers for serialization purposes.
-
-Used in "simplified" records:
-
-- `simpleRecordType`: A predefined record type.
-- `text`: Record's text for appropriate record types.
-- `uri`: Record's URI for appropriate record types.
-- `languageCode`: Record's language tag for appropriate record types.
-- `textEncoding`: Record's text encoding for appropriate record types. 0 - UTF8, 1 - UTF16.
-- `mimeType`: Record's mime type for appropriate record types.
-- `packageName`: Android package name for appropriate record types.
-- `domain`: Domain for appropriate record types.
-- `domainDataType`: Domain data type for appropriate record types.
-
-**Simple Record Type**
-```csharp
-public enum SimpleRecordType { 
-    None, 
-    Text, 
-    Application, 
-    External, 
-    Mime, 
-    URI 
-}
-```
-
-**Type Name Format**
-```csharp
-public enum SimpleRecordType { 
-    None, 
-    Text, 
-    Application, 
-    External, 
-    Mime, 
-    URI 
-}
-```
-
-**Language Code**
-```csharp
-public enum LanguageCode { 
-    en
-}
-```
-
-**Text Encoding**
-```csharp
-public enum TextEncoding { 
-    UTF8, 
-    UTF16 
-}
-```
+Recommended frequency values are between 50 and 500 Hz while amplitudes are always normalized (0.0 to 1.0)
 
 ## 📫Remote 
 Files in `Remote\` are extra content that has been synced from the web. For example, ZINC has an internal core database of products but if new products come out and ZINC is not ready to update then the new products can be added online and they will be pulled and merged automagically.
